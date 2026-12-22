@@ -1,0 +1,17 @@
+{
+  "datasets/w11-r3/revisions-before-close.json": "829d97ea1d65d6315a9d8005851027948ae94ddf51fc9562f6c4ffbc30e32cdd",
+  "datasets/w11-r3/minutes-strict.csv": "27906aae8d10c375ed139307ab44c47eaaf8462489d41517e62039d0a9ae8399",
+  "datasets/w11-r3/README.md": "be570d29dca7e480d61b45d082597a5990921e1322d866e411898e819884c277",
+  "datasets/w11-r3/quality.json": "a3714df27e1a4356efca5c3097af8525f63f5633f08f97f019defeff7c894cfc",
+  "datasets/w11-r3/minutes-sensor-only.csv": "7161b586b60a46a6f9c72787373924bf4caebbf3a321c0d302615e8b81503061",
+  "datasets/w11-r3/telemetry-raw.jsonl": "21989708a15d8e754a1420ce6ddd5f8314292b99cd448bb95746e08ffcf33893",
+  "datasets/w11-r3/window-ledger-60.csv": "03093792706cb5f2b585f1b475a055b170d690b3609c6c369cdc05655ba141de",
+  "datasets/w11-r3/session.json": "4c7c24769b4993aa42d4baad3daac7036ccb7ca322359608f8d122837433be42",
+  "datasets/w11-r3/telemetry.jsonl": "ef84a6808c6b157c121d5698b5700ec4d38927fedb7bbb0b6f9a6198f7e2165c",
+  "datasets/w11-r3/window-ledger-30.csv": "8b7152b56bbc5b9312ca9f168eb7d2fba4318e7bc3b8f225cd2472d47e37505f",
+  "datasets/w11-r3/revisions.json": "7e91d03f7508c62e7b371881c42a1d1073f005e7a6f4b3b0a8cf3b907e72738a",
+  "datasets/w11-r3/journal-original.json": "38b4c44954083f65d7dfc55a85fd9be1be95bf0823ed5dd6005f91c451063bd7",
+  "datasets/w11-r3/database-snapshot.json": "77ec68d56768c1e6f7bfcdbf57ede9a9ae7e433e490dedd889fa597a546497df",
+  "datasets/w11-r3/provenance.json": "76c6e707d3e0af0f49370c3128e130b8db92c6cd2d70e755772e8c4e9589b47c",
+  "tools/audit_w11_r3.py": "031b933f7e02646b59486e251d50398beb460df253c74687b369a5cfe7d9abad"
+}

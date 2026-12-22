@@ -1,0 +1,42 @@
+[
+  {
+    "file": "predictions-30-R1.csv",
+    "session": "W11-R1",
+    "horizon_minutes": 30,
+    "n": 1050,
+    "mae_persistence": 0.43830049476190475,
+    "mae_ridge": 0.3596653421149582,
+    "skill_pct": 17.94092262881497,
+    "matches_source_metrics": true
+  },
+  {
+    "file": "predictions-60-R1.csv",
+    "session": "W11-R1",
+    "horizon_minutes": 60,
+    "n": 1020,
+    "mae_persistence": 0.7770824161764706,
+    "mae_ridge": 0.5730219586908862,
+    "skill_pct": 26.25982176892334,
+    "matches_source_metrics": true
+  },
+  {
+    "file": "predictions-30-R4.csv",
+    "session": "W11-R4",
+    "horizon_minutes": 30,
+    "n": 1391,
+    "mae_persistence": 0.8432613443565781,
+    "mae_ridge": 0.9550671249652816,
+    "skill_pct": -13.258734241400937,
+    "matches_source_metrics": true
+  },
+  {
+    "file": "predictions-60-R4.csv",
+    "session": "W11-R4",
+    "horizon_minutes": 60,
+    "n": 1361,
+    "mae_persistence": 1.526628624540779,
+    "mae_ridge": 1.496874444246466,
+    "skill_pct": 1.9490123410507376,
+    "matches_source_metrics": true
+  }
+]

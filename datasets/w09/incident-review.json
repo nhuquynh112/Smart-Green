@@ -1,0 +1,27 @@
+{
+  "user_confirmation": "User confirmed no watering, probe/pot/wiring/float intervention or manual reset during W09, including flagged times.",
+  "source": "conversation after audit",
+  "fault_cause": "unresolved; no physical cause established",
+  "suspect_changes": [
+    {
+      "timestamp": "2026-11-25 12:49:59+00:00",
+      "soil_pct": 45.56136,
+      "soil_raw": 1813,
+      "change_pp": 17.10183
+    },
+    {
+      "timestamp": "2026-11-25 13:03:29+00:00",
+      "soil_pct": 30.874670000000002,
+      "soil_raw": 2038,
+      "change_pp": -11.292429999999996
+    },
+    {
+      "timestamp": "2026-11-25 14:16:30+00:00",
+      "soil_pct": 42.36292,
+      "soil_raw": 1862,
+      "change_pp": 12.663180000000004
+    }
+  ],
+  "policy": "Quarantine derived data from 2026-11-25T12:49:00Z (19:49 Vietnam, beginning of minute of first jump) to end; no raw deletion. Earlier segment remains development candidate, not independent holdout.",
+  "excluded_from_training_until_resolved": true
+}

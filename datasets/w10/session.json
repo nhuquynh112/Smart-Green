@@ -1,0 +1,7 @@
+{
+  "session_id": "4fe989ffda735df63a8e6ca8c66ea96e",
+  "device_id": "garden-01",
+  "revision": 8,
+  "active": 0,
+  "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-11-29T03:45:34+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-11-28T09:01:59.000Z\",\"event_id\":\"150900aa3cef496d94f787279c21d9f0\",\"method\":\"hand\",\"started_at\":\"2026-11-28T09:01:26.000Z\",\"volume_ml\":20}],\"history_complete\":true,\"last_watered_at_before_start\":null,\"name\":\"w10\",\"notes\":\"19:14:02 ngày 28/11/2026 phát hiện cảm biến đất lỗi ADC = 0. Đến 19:15:57 cảm biến hoạt động trở lại, độ ẩm 15,01%, ADC = 2281. Nghi ngờ đầu nối tiếp xúc không ổn định. Chưa xác định chính xác thời điểm bắt đầu lỗi.\",\"observations\":[],\"start\":\"2026-11-28T03:44:01+00:00\",\"unknown_intervals\":[]}"
+}

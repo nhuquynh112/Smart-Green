@@ -1,0 +1,50 @@
+[
+  {
+    "horizon": 30,
+    "outside_training_ranges": {
+      "soil_pct": 674,
+      "soil_lag_5": 674,
+      "soil_lag_15": 674,
+      "slope_15": 40,
+      "temperature_c": 326,
+      "humidity_pct": 387,
+      "minutes_since_water": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "light_raw": 0,
+      "light_lag_5": 0,
+      "light_lag_15": 0,
+      "light_mean_15": 0,
+      "light_slope_15": 0
+    },
+    "delta_target": {
+      "min": -16.187985,
+      "max": 14.327675,
+      "mean": 0.08653175074183979
+    }
+  },
+  {
+    "horizon": 60,
+    "outside_training_ranges": {
+      "soil_pct": 644,
+      "soil_lag_5": 644,
+      "soil_lag_15": 644,
+      "slope_15": 40,
+      "temperature_c": 326,
+      "humidity_pct": 387,
+      "minutes_since_water": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "light_raw": 0,
+      "light_lag_5": 0,
+      "light_lag_15": 0,
+      "light_mean_15": 0,
+      "light_slope_15": 25
+    },
+    "delta_target": {
+      "min": -15.665794999999996,
+      "max": 15.796345000000002,
+      "mean": 0.2463491304347828
+    }
+  }
+]

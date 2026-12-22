@@ -1,0 +1,17 @@
+{
+  "snapshot": "artifacts/w11-r3-inspection/snapshot-20261204T133805Z.json",
+  "snapshot_sha256": "c1798034a3584ce9449a95d34782e0698db8b2b884c51005358d3b461edb4a46",
+  "snapshot_at": "2026-12-04 13:38:05.686956+00:00",
+  "close_readback": "artifacts/w11-r3-inspection/after-close.json",
+  "raw_modified": false,
+  "history_complete_changed": false,
+  "selection": "Snapshot captured after final sample; filter measured_at to confirmed session interval. Not a fresh DB export.",
+  "event_tables": "Verified live: no watering_events or commands during session; user confirms no hand watering",
+  "user_confirmation": "No watering during R3, ended 19:00 Dec4, touched wiring only. Exact handling time and prior watering remain unknown.",
+  "prospective_validation": false,
+  "reason": "No verified pre-R3 freeze for the new candidate; prior watering missing; no watering cycle during R3.",
+  "can_trigger_pump": false,
+  "live_snapshot": "datasets/w11-r3/database-snapshot.json",
+  "live_captured_at": "2026-12-04T13:52:45.461384+00:00",
+  "live_raw_exact_match": true
+}

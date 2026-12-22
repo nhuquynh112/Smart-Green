@@ -1,0 +1,36 @@
+{
+  "input_rows": 2974,
+  "rows_without_selected_time": 0,
+  "output_minutes": 1487,
+  "excluded_minutes": 6,
+  "exclusions": {
+    "unknown_previous_watering": 5,
+    "watering_minute": 1
+  },
+  "time_basis": "device_timestamp",
+  "as_of": "2026-12-06T05:01:01+00:00",
+  "time_proxy": false,
+  "data_origin": "real",
+  "feature_version": "v2-watering-events",
+  "automatic_irrigation_approved": false,
+  "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering.",
+  "window_counts": [
+    {
+      "horizon": 30,
+      "valid_control": 1436,
+      "valid_light": 1436,
+      "valid_light_no_saturation": 497
+    },
+    {
+      "horizon": 60,
+      "valid_control": 1406,
+      "valid_light": 1406,
+      "valid_light_no_saturation": 467
+    }
+  ],
+  "derived_history_complete": true,
+  "database_journal_changed": false,
+  "prior_water_known": false,
+  "role": "reviewed validation diagnostics; no verified prospective R4 selection freeze",
+  "can_trigger_pump": false
+}

@@ -1,0 +1,15 @@
+{
+  "datasets/w11-r5/journal-reviewed.json": "33b73f7dd077da0e823f3f9ee228c2db94764a8e1cddb1bdabf301446b764f65",
+  "datasets/w11-r5/user-confirmation.json": "dce4c76b6c355b65440ce3667acd26068e114dda0fa1b2ee42b9638d5f5541f7",
+  "datasets/w11-r5/README.md": "ad32e0c1bc2d0e296475f717457a4d4fe6cec8b0e42b06c500b8f6e461e70372",
+  "datasets/w11-r5/quality.json": "1432ecbde819e79d845e4d8f5e78f546dda4e63f3ba63adcef90747c6d6433e5",
+  "datasets/w11-r5/telemetry-raw.jsonl": "c29f5b0ffffca96b549940e8c5fffc7ceb4c94eb63784bc49553c72b280a79f7",
+  "datasets/w11-r5/session.json": "8c27949dd06644b6e1814ba65b9ffc9f1bbd94bc609a5e246cc8dc12772d922f",
+  "datasets/w11-r5/telemetry.jsonl": "1f8cfb7b86df94b6584035bda2451a378931c31e3980f8dd8c152fc97e95fbf2",
+  "datasets/w11-r5/revisions.json": "b8b99e1251489cc66f34e3280459e040ba86e96815bdb6a37553a7964d71aa40",
+  "datasets/w11-r5/device-events.json": "074b53a5c1189838b8e19bf3bf9727a7ed1d124723df343fb4f7e3e4803387ad",
+  "datasets/w11-r5/journal-original.json": "0026e4ef8a27acbcc44da142d5229a00aef489e24e99211ca702db2a87cfe71b",
+  "datasets/w11-r5/minutes-reviewed.csv": "9f004c28c09fc64c48419bbc66dd731d81d3cb0c22aa2db84ed5d688b503f637",
+  "datasets/w11-r5/database-snapshot.json": "5821cb3a9d8c2bf219b1a1fc205f14c738d147d1283754d6dda38a9d400103f6",
+  "tools/audit_w11_r5.py": "00ddcab003529d036151d9f230a68103531d6cfeb7dd45b1ebd02456de11844d"
+}

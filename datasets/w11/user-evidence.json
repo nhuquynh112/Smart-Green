@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-01",
+  "source": "user conversation and W11 handoff",
+  "watering_volume_ml": null,
+  "prior_water": null,
+  "probe_movement": "around 22:13 30/11/2026 UTC+07; physically moved to different location",
+  "fault_intervention": "User answered khong to action during 15:38–16:17 ADC zero",
+  "full_history": "Not confirmed: chose option 2 (other/unknown events), then answered bị lỗi hay sao ấy; do not infer complete history.",
+  "database_modified": false
+}

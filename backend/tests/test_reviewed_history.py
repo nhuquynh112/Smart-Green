@@ -52,3 +52,21 @@ def test_pump_outside_coverage_and_unmatched_journal_pump_rejected():
         call(doc,rows,[pump(T-timedelta(minutes=10),T-timedelta(minutes=9))])
     doc['events']=[dict(event_id='p',started_at=T.isoformat(),ended_at=(T+timedelta(seconds=1)).isoformat(),method='pump',actual_ms=1000,volume_ml=None)]
     with pytest.raises(ValueError,match='chưa khớp'):call(doc,rows,[])
+
+
+def test_in_session_hand_watering_recovers_only_post_water_data_without_editing_journal():
+    import copy
+    doc,rows=setup();doc['last_watered_at_before_start']=None
+    a=T+timedelta(minutes=2);b=a+timedelta(seconds=35)
+    doc['events']=[dict(event_id='h',started_at=a.isoformat(),ended_at=b.isoformat(),method='hand',volume_ml=30,actual_ms=None)]
+    original=copy.deepcopy(doc)
+    selected,events=call(doc,rows,[])
+    assert all(r['measured_at']>=b for r in selected)
+    assert len(events)==1 and events[0]['ended_at']==b.timestamp()
+    frame=make_recent_minute_dataframe('g',selected,events,as_of=T+timedelta(minutes=30))
+    assert len(latest_features(frame))==1
+    assert doc==original
+    with pytest.raises(ValueError,match='chồng'):
+        call(doc,rows,[pump(a,b)])
+    with pytest.raises(ValueError,match='Reset'):
+        call(doc,rows,[pump(b+timedelta(minutes=1))])

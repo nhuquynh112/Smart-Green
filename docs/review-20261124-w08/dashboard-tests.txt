@@ -1,0 +1,44 @@
+✔ polling preserves an edited mode and OFF blocks WATER (114.093539ms)
+✔ one in-flight command, ACK rejection remains visible after polling (16.638905ms)
+✔ expired command reports expiry rather than success (11.515981ms)
+✔ cooldown telemetry locks watering, then expires without another click (8.392317ms)
+✔ a newer mode ACK updates controls without waiting for periodic telemetry (19.728626ms)
+✔ quota blocks watering and displays the actual firmware limit (18.618398ms)
+✔ OFF does not show the automatic cooldown as a manual watering wait (11.228789ms)
+✔ chart preserves elapsed time and breaks missing-data intervals (8.113479ms)
+✔ device and command strings render as text instead of HTML (9.770108ms)
+✔ chart excludes overnight history and retains a single current sample (7.085558ms)
+✔ zero count limit permits manual starts but still enforces time budget (7.187263ms)
+✔ failed refresh locks WATER and clears only its notice on recovery (8.908934ms)
+✔ changing device cannot send WATER using the previous device readiness (5.136667ms)
+✔ hung refresh times out, locks WATER, and polling recovers (11.86094ms)
+✔ lost POST response reconciles the exact persisted request identity (12.433738ms)
+✔ late WATER response cannot replace newer STOP tracking (13.737218ms)
+✔ uncertain WATER ignores unrelated commands and still permits STOP (14.688638ms)
+✔ reload and another tab retain pending identity without a second POST (19.917648ms)
+✔ a STOP resolved in another tab clears the original tab uncertainty (13.264081ms)
+✔ mode-specific UI and actual AI model metadata (9.758043ms)
+✔ automatic session retries keep identity and finishing protects unsaved notes (9.897174ms)
+✔ light chart uses ADC, breaks gaps and suppresses stale or saturated trends (9.91433ms)
+✔ dashboard HTML element IDs are unique (2.788728ms)
+✔ offline chart and source-aware evaluation caption (8.524787ms)
+✔ manual UI uses lower backend cap and rejects direct oversized submission (7.967062ms)
+✔ missing limits fail closed and changing devices resets maximum (6.501934ms)
+✔ AUTO explains known tank cooldown and insufficient pulse budget without inventing thresholds (7.372874ms)
+✔ pending event alone means syncing rather than failure (6.808183ms)
+✔ soil jumps are advisory and null is not converted to zero (6.829842ms)
+✔ offline OFF is historical, not a claim that physical output is off (6.433769ms)
+✔ float notification updates only float card with independent freshness and boot identity (11.000878ms)
+✔ journal reload and selection preserve unsaved notes; dirty export is blocked (5.424231ms)
+✔ editing during a slow journal save retains the new draft and advances revision (6.036878ms)
+✔ edits during a slow list request are not overwritten (4.883075ms)
+✔ starting with edited fields gives explicit manual-save instructions (6.513859ms)
+✔ explicit discard permits loading server journal after a revision conflict (4.889085ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 497.94591

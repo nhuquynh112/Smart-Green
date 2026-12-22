@@ -1,0 +1,26 @@
+{
+  "train": [
+    "W01",
+    "W02",
+    "W03"
+  ],
+  "hyperparameters": "Frozen W02/W03 choices from 2026-11-16, then refit C1; LinearRegression delta no tuning",
+  "historical_comparators": [
+    "W04",
+    "W05"
+  ],
+  "new_holdout": [
+    "W08-R1"
+  ],
+  "excluded": [
+    "W06",
+    "W07",
+    "W08"
+  ],
+  "refit_uses_no_holdout": true,
+  "target": "delta; clip current+delta to 0..100",
+  "primary_baseline": "Persistence",
+  "decision": "Do not auto-promote any learned model based on one new session. Real Dashboard uses labelled Persistence baseline, not a claim it won on this holdout.",
+  "can_trigger_pump": false,
+  "previous_freeze_sha256": "5fc114952001f3682fb66985d4a4a89ee212d5356970c431f3a027bbe772dc49"
+}

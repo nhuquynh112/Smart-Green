@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-12-21",
+  "pages": 43,
+  "references": 22,
+  "navigation_entries": 140,
+  "navigation_unmatched": 0,
+  "arithmetic_checks_passed": 132,
+  "original_data_modified": false,
+  "deployment_modified": false,
+  "files_sha256": {
+    "Bao_cao_do_an_Smart_Garden.docx": "f9ea6cabe133653743818982bba9d220395b8b97579af96540b836c36608d099",
+    "build_report.py": "a197c136475cb3977d53c5d1f69d1215d3d3ff98ae3cab87751cc3615e51039b",
+    "finalize_report.py": "fb97e48c6a4bcf02d04a6e88c663a052e8d5514a2bcb102dfc1eb3ce6ab32b63",
+    "recheck_review_20261221.py": "21a458a757480ae40fcf1fb7ae91143187541cdad431335edf3dba5e0849b2ed",
+    "navigation-manifest.json": "e4efc497005fe95901302cb4ce305c5725bb0509e6e88b6cbd584e167a33b224",
+    "navigation-pages.json": "f9698d0764084e5c39d98c4d6bac90947495f443815f37f22aa21f877033bc8e",
+    "review-evidence-20261221/checks.json": "e27d9252c51ad16a0dc62a675f3ebcee2f5e0f161c95f2351c13025d693f9334"
+  }
+}

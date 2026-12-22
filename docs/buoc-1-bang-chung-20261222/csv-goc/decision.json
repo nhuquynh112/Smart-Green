@@ -1,0 +1,11 @@
+{
+  "status": "NOT_READY_FOR_DEPLOYMENT",
+  "fits_completed": 60,
+  "tests_passed": 6,
+  "candidate": "long_control_a1000_uniform",
+  "selection_scope": "retrospective development only",
+  "next_independent_test": "W12 unused; not requested yet",
+  "production_model_changed": false,
+  "can_trigger_pump": false,
+  "reason": "No configuration meets all pre-recorded cycle and phase gates. Do not continue adaptive search in this experiment."
+}

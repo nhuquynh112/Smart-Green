@@ -1,0 +1,30 @@
+{
+  "base_commit": "d12515184c56e6424fca6d021db80f1735e0a43c",
+  "applied_to_runtime": false,
+  "files": {
+    ".gitignore": {
+      "base_sha256": "5fb84abfde057a3637b6cc53781b84eb9fbdc6b6a9e399d3e6d613a313bf3350",
+      "prepared_sha256": "3caf68842bebdd33623b7316551072388202db6443075b032726efcd18b5615d"
+    },
+    "backend/static/index.html": {
+      "base_sha256": "21055384ea7897f5d1de17dc4a2dd8ed3ed5bac412ad5c7772f154a6491a546e",
+      "prepared_sha256": "64a0a5d6b64ffe0155a011859250fa55923066ac7eef7b70e7f68334f304f4a6"
+    },
+    "backend/backup_db.py": {
+      "base_sha256": "c3c34ea03dd107a412fa469ca938f9a0ae5c57fae866dbc07b0a3a68c2787909",
+      "prepared_sha256": "dfefc3a39464b1fd606970a676ce27fe3c6507a1b77da37c8b5551ea3a66bb03"
+    },
+    "backend/tests/dashboard_controls.test.cjs": {
+      "base_sha256": "0637ff8d8b21ca1a2a48b46173dbb6ad6e0c7eae9e11af4c591df77f8de85231",
+      "prepared_sha256": "9f437d4d586a664ec880737805004674af8352f65d0ec40fce9ccc62ebc18780"
+    },
+    "backend/tests/test_api.py": {
+      "base_sha256": "95f729c6e7b31814cce932add8734cd053e1656025cb8a280463bf6f4e9edbb4",
+      "prepared_sha256": "6ac0985e754f7f59b8879a73dfb086d25519b2e620cc69a672f598158cd86756"
+    },
+    "backend/tests/test_backup_integrity.py": {
+      "base_sha256": null,
+      "prepared_sha256": "837d24d7571f856c9fe04307992000b897154c5434dc6fc53063788825d4c8bf"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "w08_manifest": true,
+  "w08_original_backup": true,
+  "w08-r1_manifest": true,
+  "w08-r1_original_backup": true,
+  "frozen_models_and_training_unchanged": true,
+  "no_30min_window_crosses_movement": true,
+  "no_60min_window_crosses_movement": true
+}

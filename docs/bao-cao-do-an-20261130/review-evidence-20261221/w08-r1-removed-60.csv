@@ -1,0 +1,2 @@
+timestamp,soil_pct,soil_lag_5,soil_lag_15,slope_15,temperature_c,humidity_pct,minutes_since_water,hour_sin,hour_cos,target,label_time,light_raw,light_lag_5,light_lag_15,light_mean_15,light_slope_15
+2026-11-24 07:56:00+00:00,21.018275,21.475195,21.475195,-0.030461333333333347,33.4,66.55,100.25,0.8746197071393959,-0.484809620246337,20.953,2026-11-24 08:56:00+00:00,3407.5,3480.0,3311.5,3440.4666666666667,6.4

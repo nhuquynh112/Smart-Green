@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "device_id": "garden-01",
+  "calibration_id": "soil-2511-979",
+  "data_origin": "real",
+  "coverage_start": "2026-12-05T04:13:37+00:00",
+  "coverage_end": "2026-12-06T05:01:01+00:00",
+  "history_complete": true,
+  "last_watered_at_before_start": null,
+  "events": [
+    {
+      "actual_ms": null,
+      "ended_at": "2026-12-05T04:19:35.000Z",
+      "event_id": "150ae272c86fb24940a1998978d24391",
+      "method": "hand",
+      "started_at": "2026-12-05T04:19:00.000Z",
+      "volume_ml": 30
+    }
+  ],
+  "unknown_intervals": [],
+  "observations": [],
+  "notes": "\nDerived review 2026-12-06: user confirms all within-session actions are recorded. Original DB journal unchanged; pre-session watering unknown."
+}

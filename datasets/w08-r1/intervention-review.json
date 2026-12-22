@@ -1,0 +1,24 @@
+{
+  "source": "user conversation 2026-11-24",
+  "statement": "à khúc đó em tháo di chuyển đầu dò á anh",
+  "approximate_time_vietnam": "2026-11-24 14:38",
+  "analysis_guard_utc": [
+    "2026-11-24T07:37:00Z",
+    "2026-11-24T07:41:00Z"
+  ],
+  "raw_database_changed": false,
+  "original_analysis_preserved": true,
+  "interpretation": "Physical probe movement confirmed; timing approximate. Does not prove preceding zero readings are valid. Post-watering sensitivity reported separately.",
+  "windows": {
+    "30": {
+      "control": 338,
+      "light": 338,
+      "light_no_saturation": 136
+    },
+    "60": {
+      "control": 253,
+      "light": 253,
+      "light_no_saturation": 81
+    }
+  }
+}

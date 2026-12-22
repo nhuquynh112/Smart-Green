@@ -1,0 +1,18 @@
+{
+  "pages": 47,
+  "navigation_entries": 153,
+  "references": 24,
+  "chapters": 7,
+  "figures": 6,
+  "arithmetic_checks_passed": 132,
+  "ai_tests_passed": 7,
+  "renderer": "bundled LibreOffice via render_docx.py",
+  "files": {
+    "docs/bao-cao-do-an-20261130/Bao_cao_do_an_Smart_Garden.docx": "5eaf78422f72fb0d93afad6acc0b453178f2a8a02fc7f77c131c8b38d5cf01bf",
+    "docs/bao-cao-do-an-20261130/build_report.py": "bb7790b9d2da821a9a80ea7afba4fe5e574085d6abf6b49c2c493078105d3077",
+    "docs/bao-cao-do-an-20261130/navigation-pages.json": "2a340d8a032b3eeafb95f4c6f2b9d0cbd42fee95633c8a10412e67df354649b4",
+    "docs/bao-cao-do-an-20261130/evidence/so_do_khoi.svg": "97ba69faae87fb965efe7f9fc9c83fdda7d90351c091e8352cd42ea797d94d68",
+    "docs/bao-cao-do-an-20261130/evidence/so_do_chi_tiet.svg": "bb1dad932aa42edf202e77d42056d19645429696cf065012987aaa66f80b57b1",
+    "docs/bao-cao-do-an-20261130/evidence/USER_CONFIRMATION_20261221.md": "00a8c79cadbab695ed34eeba17dbcd1e801871e62b8dff5d236e7dea2e98a686"
+  }
+}

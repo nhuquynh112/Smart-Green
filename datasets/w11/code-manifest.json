@@ -1,0 +1,10 @@
+{
+  "tools/export_w11_snapshot.py": "e68b3161325638ab73918101cf2beda29ddac27c87d07d78f86c891430430ef7",
+  "tools/audit_w11.py": "283f11caaf878e2321e18524d37fe3ce6a42ab343e7e3a8da7f38878fff1fd82",
+  "tools/report_w11.py": "e5cbe9e55f54300580405205c55a1ddb64c5a15ea94ad751893e29e6adc87ab4",
+  "tools/tests/test_w11_audit.py": "8e0ce505055cc038903b43ac9afbb8b28611a256039da0394a9e6602f7a25114",
+  "tools/build_ai_dataset.py": "4836d0a900cc6787a335e4773a3d7c83736bb50aec8c63b790007cbed4756d2e",
+  "ai/smart_green_ai/features.py": "3515a985cd69c2099b5b048cbf374a8ef6983707da0ede508395c3e7cc453fc6",
+  "ai/smart_green_ai/light_features.py": "282b05deeddc208107389b32f3c7f8214da3d68236a2e2041ec14f6e004622e7",
+  "ai/smart_green_ai/delta_experiment.py": "01d99162df3e10397448e90f9eca5c099eccad6a0ed1f5b9f8060927a57ecfaf"
+}

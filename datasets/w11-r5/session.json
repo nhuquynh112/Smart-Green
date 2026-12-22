@@ -1,0 +1,7 @@
+{
+  "session_id": "73f87e1ad2d029f8270f8ea968ae100f",
+  "device_id": "garden-01",
+  "revision": 3,
+  "active": 0,
+  "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-07T09:06:32+00:00\",\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11-r5\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T07:04:01+00:00\",\"unknown_intervals\":[]}"
+}

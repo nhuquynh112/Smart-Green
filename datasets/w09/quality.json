@@ -1,0 +1,171 @@
+{
+  "rows": 1440,
+  "boots": {
+    "918d30f66df62af9": 1440
+  },
+  "calibrations": {
+    "soil-2511-979": 1440
+  },
+  "duplicate_identity": 0,
+  "invalid_soil": 0,
+  "invalid_air": 0,
+  "adc_zero": 0,
+  "soil_below_wet979": 0,
+  "light_saturated": 79,
+  "pump_on_samples": 0,
+  "received_at": {
+    "first": "2026-11-25 03:35:29.510532+00:00",
+    "last": "2026-11-25 15:35:02.013209+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 29.999547,
+    "gaps_over90": []
+  },
+  "timestamp": {
+    "first": "2026-11-25 03:35:27+00:00",
+    "last": "2026-11-25 15:34:59+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.0,
+    "gaps_over90": []
+  },
+  "ranges": {
+    "soil_pct": {
+      "min": 28.32898,
+      "max": 45.56136,
+      "missing": 0
+    },
+    "soil_raw": {
+      "min": 1813,
+      "max": 2077,
+      "missing": 0
+    },
+    "temperature_c": {
+      "min": 31.9,
+      "max": 34.2,
+      "missing": 0
+    },
+    "humidity_pct": {
+      "min": 54.0,
+      "max": 67.1,
+      "missing": 0
+    },
+    "light_raw": {
+      "min": 985,
+      "max": 4095,
+      "missing": 0
+    }
+  },
+  "soil_jumps_over20pp": [],
+  "duration_seconds": 43214.0,
+  "active_sessions": [],
+  "first_sample": {
+    "device_id": "garden-01",
+    "boot_id": "918d30f66df62af9",
+    "sample_seq": 46,
+    "uptime_ms": 1349777,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-11-25 03:35:29.510532+00:00",
+    "soil_raw": 1923,
+    "soil_pct": 38.3812,
+    "soil_valid": true,
+    "temperature_c": 32.0,
+    "humidity_pct": 64.2,
+    "air_valid": true,
+    "light_raw": 3120,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-11-25 03:35:27+00:00",
+    "pump_on": false
+  },
+  "last_sample": {
+    "device_id": "garden-01",
+    "boot_id": "918d30f66df62af9",
+    "sample_seq": 1485,
+    "uptime_ms": 44520795,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-11-25 15:35:02.013209+00:00",
+    "soil_raw": 1909,
+    "soil_pct": 39.29504,
+    "soil_valid": true,
+    "temperature_c": 32.0,
+    "humidity_pct": 66.1,
+    "air_valid": true,
+    "light_raw": 2556,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-11-25 15:34:59+00:00",
+    "pump_on": false
+  },
+  "soil_change_pp": 0.9138400000000004,
+  "mode_counts": {
+    "OFF": 1440
+  },
+  "fault_counts": {
+    "clock_fault": 0,
+    "storage_fault": 0
+  },
+  "clock_not_ready": 0,
+  "sequence_discontinuities": [],
+  "uptime_decreases": 0,
+  "receive_delay_seconds": {
+    "min": 0.682289,
+    "max": 32.375448
+  },
+  "previous_sample_received_at": "2026-11-25 03:35:00.088010+00:00",
+  "network_failure_counter": {
+    "first": 55,
+    "last": 211,
+    "note": "Cumulative attempts; not a count of lost telemetry. Compare sequence and gaps."
+  },
+  "telemetry_overwrite_max": 0,
+  "valid_records_by_declared_rules": 1440,
+  "minute_quality": {
+    "input_rows": 1440,
+    "rows_without_selected_time": 0,
+    "output_minutes": 720,
+    "excluded_minutes": 1,
+    "exclusions": {
+      "outside_journal_coverage": 1
+    },
+    "time_basis": "device_timestamp",
+    "as_of": "2026-11-25T15:35:29+00:00",
+    "time_proxy": false,
+    "data_origin": "real",
+    "feature_version": "v2-watering-events",
+    "automatic_irrigation_approved": false,
+    "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering."
+  },
+  "windows": {
+    "30": {
+      "control": 674,
+      "light": 674,
+      "light_no_saturation": 588
+    },
+    "60": {
+      "control": 644,
+      "light": 644,
+      "light_no_saturation": 558
+    }
+  },
+  "technical_valid_percent_not_physical_verification": 100.0,
+  "confirmed_no_intervention": true,
+  "analysis_disposition": "CONDITIONAL: unexplained soil steps; conservative pre-19:49 subset only for development candidate",
+  "conservative_windows": {
+    "30": {
+      "control": 508,
+      "light": 508,
+      "light_no_saturation": 451
+    },
+    "60": {
+      "control": 478,
+      "light": 478,
+      "light_no_saturation": 423
+    }
+  },
+  "quarantined_minutes": 166
+}

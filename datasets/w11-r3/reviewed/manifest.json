@@ -1,0 +1,9 @@
+{
+  "datasets/w11-r3/reviewed/journal-reviewed.json": "442d39ce7061aadc1d30e2c388a406c952a7c40d9007f9778d50dcec9f9b541a",
+  "datasets/w11-r3/reviewed/README.md": "e1f6a49ffbbf1dad4e273aeea1a246b3d3d3cf496f4f4a1d398480cc58f62618",
+  "datasets/w11-r3/reviewed/quality.json": "262579dde6e40051466caff9b177ad58a3c1871b83aaf1a70857b499cee40a76",
+  "datasets/w11-r3/reviewed/eligible-windows-30.csv": "b2ff7d00a3b19634882cbddccc1be5b182c21e6dff6f7e93ac83bfecd163f53a",
+  "datasets/w11-r3/reviewed/minutes-reviewed.csv": "75c21fcde34b886ed34509a2632baf29976b54cee34c6447d17d47ffb42e1c75",
+  "datasets/w11-r3/reviewed/eligible-windows-60.csv": "146a97f4cb0c3b8f07a43a256e7a1304805ebba79d7bd509380ffd2cf988a7ed",
+  "tools/review_w11_r3.py": "8d49eebb77317cb4bb126f231387c8286cd785f7939ea7a8e576c5596343f289"
+}

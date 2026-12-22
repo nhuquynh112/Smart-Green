@@ -1,0 +1,388 @@
+{
+  "artifacts/w10-ai-20261129/horizon-30/hist_gradient_boosting_control.joblib": {
+    "sha256": "8906ba83df502a74d5292b55f4997d76e363fba8e34cd81ff892f67ab592e28a",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "params": {
+        "max_leaf_nodes": 3,
+        "l2_regularization": 10.0
+      },
+      "horizon": 30,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-30/hist_gradient_boosting_light.joblib": {
+    "sha256": "c2de85ef32b3accff31e3be17254d75b8b0e7af5eff5a06c80ea3ea6bc0b7900",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos",
+        "light_raw",
+        "light_lag_5",
+        "light_lag_15",
+        "light_mean_15",
+        "light_slope_15"
+      ],
+      "params": {
+        "max_leaf_nodes": 3,
+        "l2_regularization": 10.0
+      },
+      "horizon": 30,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-30/random_forest_control.joblib": {
+    "sha256": "ca9eea3cbb12d135fa950ef4ae404c77bb2d7a5c534fa234f31acbb0e4801491",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 20
+      },
+      "horizon": 30,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-30/random_forest_light.joblib": {
+    "sha256": "669cb2c46791df0ab8f10191371571223b385f20c192cafae0562846fa117164",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos",
+        "light_raw",
+        "light_lag_5",
+        "light_lag_15",
+        "light_mean_15",
+        "light_slope_15"
+      ],
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 20
+      },
+      "horizon": 30,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-30/ridge_control.joblib": {
+    "sha256": "eaa748ab351ece8e93cf2c279d62475444fb21e3d08c2ca5f5f2318186319bf7",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "params": {
+        "alpha": 100.0
+      },
+      "horizon": 30,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-30/ridge_light.joblib": {
+    "sha256": "1c49ce8095abc4e16622ced05b78e76886decb1edba3d54f71db415b8eb5fc7b",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos",
+        "light_raw",
+        "light_lag_5",
+        "light_lag_15",
+        "light_mean_15",
+        "light_slope_15"
+      ],
+      "params": {
+        "alpha": 100.0
+      },
+      "horizon": 30,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-60/hist_gradient_boosting_control.joblib": {
+    "sha256": "ebf35dc00f52335afd515d8e13c2d73fea2bd1ed48c01e2b6786311ce707e273",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "params": {
+        "max_leaf_nodes": 7,
+        "l2_regularization": 10.0
+      },
+      "horizon": 60,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-60/hist_gradient_boosting_light.joblib": {
+    "sha256": "f42ba04b0c54887608a6d9dcd35984124d3129941e933254a1b51c6ec482c6f5",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos",
+        "light_raw",
+        "light_lag_5",
+        "light_lag_15",
+        "light_mean_15",
+        "light_slope_15"
+      ],
+      "params": {
+        "max_leaf_nodes": 7,
+        "l2_regularization": 10.0
+      },
+      "horizon": 60,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-60/random_forest_control.joblib": {
+    "sha256": "a301eb5823fa1cfb078b321f1b89101811c85d51fe172c2b477219c8d5b55401",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 20
+      },
+      "horizon": 60,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-60/random_forest_light.joblib": {
+    "sha256": "774304153e5817f3f4257463817ce22d8f5180f38cd1d10ebd8cdbeb7628eccf",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos",
+        "light_raw",
+        "light_lag_5",
+        "light_lag_15",
+        "light_mean_15",
+        "light_slope_15"
+      ],
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 20
+      },
+      "horizon": 60,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-60/ridge_control.joblib": {
+    "sha256": "6c0d76ee581da76e4e2025cdd26646ffeb686490962d70ab5a1d27c015df5231",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "params": {
+        "alpha": 100.0
+      },
+      "horizon": 60,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  },
+  "artifacts/w10-ai-20261129/horizon-60/ridge_light.joblib": {
+    "sha256": "37da7c6c166116b9a04c0c07ee5db291d21b16e889ea60c373a32354ac868c63",
+    "metadata": {
+      "features": [
+        "soil_pct",
+        "soil_lag_5",
+        "soil_lag_15",
+        "slope_15",
+        "temperature_c",
+        "humidity_pct",
+        "minutes_since_water",
+        "hour_sin",
+        "hour_cos",
+        "light_raw",
+        "light_lag_5",
+        "light_lag_15",
+        "light_mean_15",
+        "light_slope_15"
+      ],
+      "params": {
+        "alpha": 100.0
+      },
+      "horizon": 60,
+      "target": "delta",
+      "data_origin": "real",
+      "can_trigger_pump": false,
+      "train_cycles": [
+        "C1",
+        "C3",
+        "C4"
+      ],
+      "status": "candidate_pending_W11_W12"
+    }
+  }
+}

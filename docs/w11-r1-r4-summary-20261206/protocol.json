@@ -1,0 +1,10 @@
+{
+  "role": "retrospective synthesis of already-inspected validation data",
+  "fit_performed": false,
+  "comparison": "Same W10 artifacts and 1-minute pipeline, post-water only; R2 prewater excluded because belongs to R1 cycle; R3 same watering cycle as R2",
+  "W12_used": false,
+  "production_changed": false,
+  "can_trigger_pump": false,
+  "phases": "Anchor water age: 0-2h / 2-6h / over6h. Labels may fall in following phase.",
+  "raw_modified": false
+}

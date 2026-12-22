@@ -1,0 +1,13 @@
+block,start,end_exclusive,cycle,note,horizon,n,no_light_saturation
+pre_A,2026-11-28T10:45+07:00,2026-11-28T11:35+07:00,C3,Stable before unexplained step; independent accuracy unverified,30,5,5
+pre_A,2026-11-28T10:45+07:00,2026-11-28T11:35+07:00,C3,Stable before unexplained step; independent accuracy unverified,60,0,0
+pre_B,2026-11-28T12:06+07:00,2026-11-28T16:01+07:00,C3,Stable after earlier unexplained level change; sensitivity only,30,190,135
+pre_B,2026-11-28T12:06+07:00,2026-11-28T16:01+07:00,C3,Stable after earlier unexplained level change; sensitivity only,60,160,135
+post_A,2026-11-28T16:02+07:00,2026-11-28T19:13+07:00,C4,Conservative primary training candidate,30,146,49
+post_A,2026-11-28T16:02+07:00,2026-11-28T19:13+07:00,C4,Conservative primary training candidate,60,116,19
+post_B,2026-11-28T19:18+07:00,2026-11-28T23:04+07:00,C4,After connector intervention; level validity unverified,30,181,70
+post_B,2026-11-28T19:18+07:00,2026-11-28T23:04+07:00,C4,After connector intervention; level validity unverified,60,151,70
+post_C,2026-11-28T23:08+07:00,2026-11-29T00:56+07:00,C4,After unexplained step; sensitivity only,30,63,11
+post_C,2026-11-28T23:08+07:00,2026-11-29T00:56+07:00,C4,After unexplained step; sensitivity only,60,33,11
+post_D,2026-11-29T01:02+07:00,2026-11-29T10:45+07:00,C4,Long stable period but baseline shifted after fault; sensitivity only,30,538,538
+post_D,2026-11-29T01:02+07:00,2026-11-29T10:45+07:00,C4,Long stable period but baseline shifted after fault; sensitivity only,60,508,508

@@ -1,0 +1,13 @@
+{
+  "model": "ridge_delta_v4_experimental",
+  "status": "experimental_not_independently_validated",
+  "training_excludes": [
+    "R4",
+    "W12"
+  ],
+  "models": {
+    "long_control_a1000_uniform-30-R4.joblib": "9e4d65a0435c5e98a370c5331d28294ed747becd53f82c41f074a54ce597e631",
+    "long_control_a1000_uniform-60-R4.joblib": "54bb7b34bdb2f66e9111351958fdd717ea700f2d471afc7e0bd91f55616e71b6"
+  },
+  "can_trigger_pump": false
+}

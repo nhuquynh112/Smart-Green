@@ -1,0 +1,20 @@
+{
+  "30": {
+    "historical_windows": 338,
+    "fit_windows": 282,
+    "removed": 56,
+    "all_removed_before_last_watering": true
+  },
+  "60": {
+    "historical_windows": 253,
+    "fit_windows": 252,
+    "removed": 1,
+    "all_removed_before_last_watering": true
+  },
+  "hgb_30": {
+    "persistence_mae": 0.8514700856164384,
+    "hgb_mae": 0.8034048323657753,
+    "improvement_pct": 5.644972625886835
+  },
+  "scope": "Read-only historical snapshots; no R6, live DB, retraining or source edits."
+}

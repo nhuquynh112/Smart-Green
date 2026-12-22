@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "failures": [
+    "30: overall MAE gain below 10%",
+    "30/0-2h: MAE degradation above 5%",
+    "30/2-6h: MAE degradation above 5%",
+    "60: overall MAE gain below 10%",
+    "60/0-2h: MAE degradation above 5%",
+    "60/2-6h: MAE degradation above 5%"
+  ],
+  "can_trigger_pump": false,
+  "production_model": "Persistence",
+  "deployed": false,
+  "fit_performed": false,
+  "SG_AI_COMMANDS_ENABLED": "false",
+  "W12_ready": false
+}

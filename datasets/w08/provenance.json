@@ -1,0 +1,8 @@
+{
+  "snapshot_sha256": "af63d3217e8f16191618d8da2518a7a3a27f30e2db2833a9f605a05ed3af93cb",
+  "captured_at": "2026-11-24T14:29:22.035099+00:00",
+  "selection": "received_at >= start and < end; garden-01 real",
+  "raw_modified": false,
+  "database_history_complete": false,
+  "derived_history_review": false
+}

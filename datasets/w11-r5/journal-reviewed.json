@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "device_id": "garden-01",
+  "calibration_id": "soil-2511-979",
+  "data_origin": "real",
+  "coverage_start": "2026-12-07T07:04:01+00:00",
+  "coverage_end": "2026-12-07T09:06:32+00:00",
+  "history_complete": true,
+  "last_watered_at_before_start": null,
+  "events": [],
+  "unknown_intervals": [],
+  "observations": [],
+  "notes": "Derived review: user confirms no actions during R5 (khong lam gi het). Previous watering before session is still unknown. Sensor-check only."
+}

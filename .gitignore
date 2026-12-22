@@ -35,3 +35,6 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Portable DB backups contain device credentials and must remain local.
+/backups/

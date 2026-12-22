@@ -1,0 +1,14 @@
+{
+  "datasets/sensor-check-wet-01/steps-over3pp.csv": "b3b41c2a1ee478d5d06159221a4d396924951271868d03cd07408b22d4feef65",
+  "datasets/sensor-check-wet-01/README.md": "866f928b5ab122a45b7aa3b6927440a5e3ad93e05af0e868244230f87eac5e0a",
+  "datasets/sensor-check-wet-01/quality.json": "8e05c33b7d149d83f666396ebe7fc1181a7ee03698d8dff15e6ef8a807f7fc7e",
+  "datasets/sensor-check-wet-01/segments.csv": "d7bcb0d3cd77e6ab50f435b2334b1f0c54721a26c22668378d33dfa5b0e5dd62",
+  "datasets/sensor-check-wet-01/telemetry-raw.jsonl": "f2ffb74ffcb8fe8b2a891ec8e6257359e5d645b698f4fa1a2d736d2fac3632bb",
+  "datasets/sensor-check-wet-01/session.json": "1bd74b528510e662af9845899ca1f57bdb192fe927f5f7f2e771db708376319f",
+  "datasets/sensor-check-wet-01/telemetry.jsonl": "eb4bd64913256ff2336b3a29517381325849fbc761ec62068adafcf61c375080",
+  "datasets/sensor-check-wet-01/revisions.json": "e6814c9e458e362925a9f0b3f732a43b4fdcf13accc6be9d58ada2e118cb07dc",
+  "datasets/sensor-check-wet-01/device-events.json": "074b53a5c1189838b8e19bf3bf9727a7ed1d124723df343fb4f7e3e4803387ad",
+  "datasets/sensor-check-wet-01/journal-original.json": "15ffa116fad7ab99017f33b43aaeef9b128f154490a9a0ba9d386e9d9388e5fc",
+  "datasets/sensor-check-wet-01/database-snapshot.json": "ac27e3684c42e12281ce9e1cc3cf2c0ea1267b22657fba5bce200750baac2b5e",
+  "tools/audit_sensor_wet.py": "4364793ef592e54a4df17428273f216700c77ba6c46f952c4d2785261a6d58ec"
+}

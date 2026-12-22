@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: polling preserves an edited mode and OFF blocks WATER
+ok 1 - polling preserves an edited mode and OFF blocks WATER
+  ---
+  duration_ms: 50.730585
+  type: 'test'
+  ...
+# Subtest: one in-flight command, ACK rejection remains visible after polling
+ok 2 - one in-flight command, ACK rejection remains visible after polling
+  ---
+  duration_ms: 9.620584
+  type: 'test'
+  ...
+# Subtest: expired command reports expiry rather than success
+ok 3 - expired command reports expiry rather than success
+  ---
+  duration_ms: 5.681103
+  type: 'test'
+  ...
+# Subtest: cooldown telemetry locks watering, then expires without another click
+ok 4 - cooldown telemetry locks watering, then expires without another click
+  ---
+  duration_ms: 4.544836
+  type: 'test'
+  ...
+# Subtest: a newer mode ACK updates controls without waiting for periodic telemetry
+ok 5 - a newer mode ACK updates controls without waiting for periodic telemetry
+  ---
+  duration_ms: 6.016555
+  type: 'test'
+  ...
+# Subtest: quota blocks watering and displays the actual firmware limit
+ok 6 - quota blocks watering and displays the actual firmware limit
+  ---
+  duration_ms: 3.636464
+  type: 'test'
+  ...
+# Subtest: OFF does not show the automatic cooldown as a manual watering wait
+ok 7 - OFF does not show the automatic cooldown as a manual watering wait
+  ---
+  duration_ms: 3.496988
+  type: 'test'
+  ...
+# Subtest: chart preserves elapsed time and breaks missing-data intervals
+ok 8 - chart preserves elapsed time and breaks missing-data intervals
+  ---
+  duration_ms: 6.108955
+  type: 'test'
+  ...
+# Subtest: device and command strings render as text instead of HTML
+ok 9 - device and command strings render as text instead of HTML
+  ---
+  duration_ms: 5.406295
+  type: 'test'
+  ...
+# Subtest: chart excludes overnight history and retains a single current sample
+ok 10 - chart excludes overnight history and retains a single current sample
+  ---
+  duration_ms: 4.775642
+  type: 'test'
+  ...
+# Subtest: zero count limit permits manual starts but still enforces time budget
+ok 11 - zero count limit permits manual starts but still enforces time budget
+  ---
+  duration_ms: 7.367726
+  type: 'test'
+  ...
+# Subtest: failed refresh locks WATER and clears only its notice on recovery
+ok 12 - failed refresh locks WATER and clears only its notice on recovery
+  ---
+  duration_ms: 6.287012
+  type: 'test'
+  ...
+# Subtest: changing device cannot send WATER using the previous device readiness
+ok 13 - changing device cannot send WATER using the previous device readiness
+  ---
+  duration_ms: 4.260655
+  type: 'test'
+  ...
+# Subtest: hung refresh times out, locks WATER, and polling recovers
+ok 14 - hung refresh times out, locks WATER, and polling recovers
+  ---
+  duration_ms: 9.040144
+  type: 'test'
+  ...
+# Subtest: lost POST response reconciles the exact persisted request identity
+ok 15 - lost POST response reconciles the exact persisted request identity
+  ---
+  duration_ms: 7.165899
+  type: 'test'
+  ...
+# Subtest: late WATER response cannot replace newer STOP tracking
+ok 16 - late WATER response cannot replace newer STOP tracking
+  ---
+  duration_ms: 15.403137
+  type: 'test'
+  ...
+# Subtest: uncertain WATER ignores unrelated commands and still permits STOP
+ok 17 - uncertain WATER ignores unrelated commands and still permits STOP
+  ---
+  duration_ms: 11.181255
+  type: 'test'
+  ...
+# Subtest: reload and another tab retain pending identity without a second POST
+ok 18 - reload and another tab retain pending identity without a second POST
+  ---
+  duration_ms: 15.330786
+  type: 'test'
+  ...
+# Subtest: a STOP resolved in another tab clears the original tab uncertainty
+ok 19 - a STOP resolved in another tab clears the original tab uncertainty
+  ---
+  duration_ms: 11.427074
+  type: 'test'
+  ...
+# Subtest: mode-specific UI and actual AI model metadata
+ok 20 - mode-specific UI and actual AI model metadata
+  ---
+  duration_ms: 9.640246
+  type: 'test'
+  ...
+# Subtest: automatic session retries keep identity and finishing protects unsaved notes
+ok 21 - automatic session retries keep identity and finishing protects unsaved notes
+  ---
+  duration_ms: 5.306286
+  type: 'test'
+  ...
+# Subtest: light chart uses ADC, breaks gaps and suppresses stale or saturated trends
+ok 22 - light chart uses ADC, breaks gaps and suppresses stale or saturated trends
+  ---
+  duration_ms: 9.136796
+  type: 'test'
+  ...
+# Subtest: dashboard HTML element IDs are unique
+ok 23 - dashboard HTML element IDs are unique
+  ---
+  duration_ms: 2.600143
+  type: 'test'
+  ...
+# Subtest: offline chart and source-aware evaluation caption
+ok 24 - offline chart and source-aware evaluation caption
+  ---
+  duration_ms: 7.109637
+  type: 'test'
+  ...
+# Subtest: manual UI uses lower backend cap and rejects direct oversized submission
+ok 25 - manual UI uses lower backend cap and rejects direct oversized submission
+  ---
+  duration_ms: 6.660309
+  type: 'test'
+  ...
+# Subtest: missing limits fail closed and changing devices resets maximum
+ok 26 - missing limits fail closed and changing devices resets maximum
+  ---
+  duration_ms: 5.480897
+  type: 'test'
+  ...
+# Subtest: AUTO explains known tank cooldown and insufficient pulse budget without inventing thresholds
+ok 27 - AUTO explains known tank cooldown and insufficient pulse budget without inventing thresholds
+  ---
+  duration_ms: 7.398171
+  type: 'test'
+  ...
+# Subtest: pending event alone means syncing rather than failure
+ok 28 - pending event alone means syncing rather than failure
+  ---
+  duration_ms: 5.793643
+  type: 'test'
+  ...
+# Subtest: soil jumps are advisory and null is not converted to zero
+ok 29 - soil jumps are advisory and null is not converted to zero
+  ---
+  duration_ms: 5.262477
+  type: 'test'
+  ...
+# Subtest: offline OFF is historical, not a claim that physical output is off
+ok 30 - offline OFF is historical, not a claim that physical output is off
+  ---
+  duration_ms: 8.260121
+  type: 'test'
+  ...
+# Subtest: float notification updates only float card with independent freshness and boot identity
+ok 31 - float notification updates only float card with independent freshness and boot identity
+  ---
+  duration_ms: 6.622794
+  type: 'test'
+  ...
+# Subtest: journal reload and selection preserve unsaved notes; dirty export is blocked
+ok 32 - journal reload and selection preserve unsaved notes; dirty export is blocked
+  ---
+  duration_ms: 3.670549
+  type: 'test'
+  ...
+# Subtest: editing during a slow journal save retains the new draft and advances revision
+ok 33 - editing during a slow journal save retains the new draft and advances revision
+  ---
+  duration_ms: 5.895005
+  type: 'test'
+  ...
+# Subtest: edits during a slow list request are not overwritten
+ok 34 - edits during a slow list request are not overwritten
+  ---
+  duration_ms: 4.261164
+  type: 'test'
+  ...
+# Subtest: starting with edited fields gives explicit manual-save instructions
+ok 35 - starting with edited fields gives explicit manual-save instructions
+  ---
+  duration_ms: 5.150095
+  type: 'test'
+  ...
+# Subtest: explicit discard permits loading server journal after a revision conflict
+ok 36 - explicit discard permits loading server journal after a revision conflict
+  ---
+  duration_ms: 4.648598
+  type: 'test'
+  ...
+# Subtest: real replay renders both horizons and never labels history as live
+ok 37 - real replay renders both horizons and never labels history as live
+  ---
+  duration_ms: 5.982543
+  type: 'test'
+  ...
+# Subtest: real prediction submits saved session revision, mode and one-use review checkbox
+ok 38 - real prediction submits saved session revision, mode and one-use review checkbox
+  ---
+  duration_ms: 8.931965
+  type: 'test'
+  ...
+# Subtest: dashboard polling preserves explicit forecast review and never auto-confirms it
+ok 39 - dashboard polling preserves explicit forecast review and never auto-confirms it
+  ---
+  duration_ms: 10.52278
+  type: 'test'
+  ...
+# Subtest: switching prediction mode or reloading session clears the request review
+ok 40 - switching prediction mode or reloading session clears the request review
+  ---
+  duration_ms: 3.342806
+  type: 'test'
+  ...
+# Subtest: real comparison labels fixed holdout and displays both MAE horizons without selecting a new model
+ok 41 - real comparison labels fixed holdout and displays both MAE horizons without selecting a new model
+  ---
+  duration_ms: 7.146312
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 487.463448

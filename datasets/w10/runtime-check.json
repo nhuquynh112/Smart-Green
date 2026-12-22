@@ -1,0 +1,4 @@
+{
+  "process_initial_environment": [],
+  "limitation": "/proc initial environment may not include values loaded by run_backend.py after startup. Saved runtime-env.json and source separately checked. No live control calls."
+}

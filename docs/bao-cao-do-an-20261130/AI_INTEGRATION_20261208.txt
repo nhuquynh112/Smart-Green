@@ -1,0 +1,27 @@
+BÀN GIAO TÍCH HỢP AI THỬ NGHIỆM — 08/12/2026
+
+Đã thực hiện:
+- backend/experimental_forecast.py: Ridge delta v4 hai horizon, kiểm tra checksum và 61 phút lịch sử.
+- backend/real_forecast.py: opt-in include_experimental; giữ forecasts Persistence; lưu nested experimental trong raw_output.
+- backend/static/index.html: checkbox, kết quả thử nghiệm riêng, bảng skill v4 và nhãn lịch sử.
+- ai/models/experimental-delta-v4/: hai artifact fold R4 và manifest SHA256. Không fit R4 hoặc W12; lựa chọn hồi cứu.
+- backend/tests/test_experimental_forecast.py: khớp artifact, dữ liệu thiếu, checksum, lưu/truy xuất, không có lệnh bơm.
+- backend/tests/test_real_forecast.py: fixture lịch sử tùy chọn và ASGI receive có nhường điều khiển.
+- backend/tests/dashboard_controls.test.cjs: hiển thị/clear kết quả thử nghiệm.
+- build_report.py và Bao_cao_do_an_Smart_Garden.docx: cập nhật kết quả, hạn chế và hướng dẫn.
+
+Kiểm chứng:
+21 passed, 1 deselected: pytest backend/tests/test_real_forecast.py backend/tests/test_experimental_forecast.py -k 'not http_authentication'
+1 passed, 16 deselected: ca HTTP xác thực chạy ngoài sandbox, SQLite bộ nhớ.
+node --test backend/tests/dashboard_controls.test.cjs: PASS (DOM mô phỏng).
+Không chạy lại toàn bộ regression, chưa kiểm thử trực tiếp trình duyệt/ESP32.
+
+Cách dùng sau khi Backend nạp mã mới:
+Đăng nhập; chọn phiên đã đóng và nhật ký đúng; chọn Xem lại phiên; xác nhận nhật ký; bật So sánh thêm Ridge; Chạy dự đoán AI.
+Persistence là dự báo chính. Nếu thiếu 61 phút hợp lệ, Ridge từ chối riêng. Dữ liệu lịch sử không phải trạng thái cây hiện tại.
+Chưa khởi động lại tiến trình Backend đang chạy trong đợt này; chưa tự thay model production hoặc tạo phiên mới.
+AI luôn can_trigger_pump=false; không thay SG_AI_COMMANDS_ENABLED, firmware, dữ liệu gốc hoặc quyền bơm.
+
+Giới hạn:
+Không ứng viên v4 đạt tất cả tiêu chí; W12 chưa sử dụng. Không chứng minh độ chính xác vật lý của cảm biến hoặc tiết kiệm nước.
+Thông tin bìa, ảnh phần cứng, nghiệm thu thực tế và kết quả W12 chưa có vẫn để bổ sung.

@@ -1,0 +1,51 @@
+[
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 1,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"W-20261207-145158-7a89\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58.600160+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T14:51:58.699200+00:00"
+  },
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 2,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"sensor-check-wet-01\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T14:52:07.844346+00:00"
+  },
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 3,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-12-07T15:27:10.000Z\",\"event_id\":\"b8cce8f07ddeffee868cdc313c34d37c\",\"method\":\"hand\",\"started_at\":\"2026-12-07T15:26:35.000Z\",\"volume_ml\":40}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"sensor-check-wet-01\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T15:28:09.787305+00:00"
+  },
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 4,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-12-07T15:27:10.000Z\",\"event_id\":\"b8cce8f07ddeffee868cdc313c34d37c\",\"method\":\"hand\",\"started_at\":\"2026-12-07T15:26:35.000Z\",\"volume_ml\":40}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"sensor-check-wet-01\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T15:28:44.689284+00:00"
+  },
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 5,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-12-07T15:27:10.000Z\",\"event_id\":\"b8cce8f07ddeffee868cdc313c34d37c\",\"method\":\"hand\",\"started_at\":\"2026-12-07T15:26:35.000Z\",\"volume_ml\":40}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"sensor-check-wet-01\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T17:01:34.711131+00:00"
+  },
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 6,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-07T17:01:37.123925+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-12-07T15:27:10.000Z\",\"event_id\":\"b8cce8f07ddeffee868cdc313c34d37c\",\"method\":\"hand\",\"started_at\":\"2026-12-07T15:26:35.000Z\",\"volume_ml\":40}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"sensor-check-wet-01\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T17:01:37.233521+00:00"
+  },
+  {
+    "session_id": "7a89436fbf13cdbb77f1b25c2852d294",
+    "revision": 7,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-07T17:01:37+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-12-07T15:27:10.000Z\",\"event_id\":\"b8cce8f07ddeffee868cdc313c34d37c\",\"method\":\"hand\",\"started_at\":\"2026-12-07T15:26:35.000Z\",\"volume_ml\":40}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"sensor-check-wet-01\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-07T14:51:58+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-07T17:01:41.250168+00:00"
+  }
+]

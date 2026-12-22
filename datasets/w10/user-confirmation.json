@@ -1,0 +1,9 @@
+{
+  "source": "conversation 2026-11-29",
+  "statement": "Khoảng 19 giờ ngày 28/11 chỉ gắn/ấn lại đầu nối khi đang chạy, không rút thiết bị hay reset. Các biến động ngày 29/11 không tác động thiết bị.",
+  "timing": "approximate; no exact manipulation timestamp asserted",
+  "unresolved": "23:04–23:06 ngày 28/11 chưa được xác nhận riêng; không tự kết luận tưới. Nguyên nhân ADC/bước nhảy vẫn chưa xác định bằng đo kiểm phần cứng.",
+  "database_modified": false,
+  "prior_watering_confirmation": "User explicitly chose: last watering ended 24/11/2026 15:58:09, no additional watering until W10 event.",
+  "training_rows_after_history_update": "Feature/target frames for both horizons exactly equal to frames used for fitting; only excluded earlier minutes changed."
+}

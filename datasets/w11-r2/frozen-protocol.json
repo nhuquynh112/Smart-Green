@@ -1,0 +1,34 @@
+{
+  "version": "prospective-validation-v1-20261202",
+  "role": "W11-R2 additional validation; not W12",
+  "candidate": "existing W10 Ridge-light, alpha=100, separate 30/60 min models",
+  "candidate_frozen_for_additional_validation": true,
+  "W12_candidate_approved": false,
+  "fit_on_W11_or_R1": false,
+  "phase_rules_hours_since_watering_end": [
+    0,
+    2,
+    6
+  ],
+  "selection_gate": "overall >=300 windows/horizon, MAE improvement >=10%, RMSE not worse; each phase >=60 windows and MAE degradation <=5%; else FAIL/insufficient, never silently omit phase",
+  "quality_gate": "reviewed irrigation/actions; fixed probe; no unverified physical discontinuity; preserve all raw; no interpolation; mask invalid or out-of-calibration samples and windows whose full history/target path crosses gaps, watering, resets or relocation; unresolved intervals make result conditional",
+  "same_rows": true,
+  "retain_light_saturation": true,
+  "no_saturation_sensitivity_only": true,
+  "can_trigger_pump": false,
+  "SG_AI_COMMANDS_ENABLED": false,
+  "production_changed": false,
+  "W12_policy": "Only after validation passes and explicit final freeze; no refit/tuning using W12; success uses same gate; if fails keep Persistence. One independent cycle is limited evidence, not broad generalization.",
+  "posthoc_disclosure": "Phase bins chosen after seeing W11-R1; W11-R1 phase scores are diagnostics only. Prospective gate applies before examining W11-R2.",
+  "hashes": {
+    "artifacts/w10-ai-20261129/horizon-30/ridge_light.joblib": "1c49ce8095abc4e16622ced05b78e76886decb1edba3d54f71db415b8eb5fc7b",
+    "artifacts/w10-ai-20261129/horizon-60/ridge_light.joblib": "37da7c6c166116b9a04c0c07ee5db291d21b16e889ea60c373a32354ac868c63",
+    "tools/build_ai_dataset.py": "4836d0a900cc6787a335e4773a3d7c83736bb50aec8c63b790007cbed4756d2e",
+    "tools/prepare_telemetry.py": "bbd4b2801307410ac35174b4cd9805ea68f5c7ae709f47bcd207ec4e33e02721",
+    "tools/watering_journal.py": "b98e4b23db425eaaf855146861975d660e3eb1689fef31a989309f50a8b34ac6",
+    "ai/smart_green_ai/features.py": "3515a985cd69c2099b5b048cbf374a8ef6983707da0ede508395c3e7cc453fc6",
+    "ai/smart_green_ai/light_features.py": "282b05deeddc208107389b32f3c7f8214da3d68236a2e2041ec14f6e004622e7",
+    "ai/smart_green_ai/delta_experiment.py": "01d99162df3e10397448e90f9eca5c099eccad6a0ed1f5b9f8060927a57ecfaf",
+    "tools/review_w11_r1_next_step.py": "e412b11b407b755ce148acbbb24f23eadad7f93cf15f4eaf42f5fa203d2c038b"
+  }
+}

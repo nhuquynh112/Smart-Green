@@ -1,0 +1,15 @@
+{
+  "selected_model": null,
+  "status": "NOT_READY_TO_FREEZE",
+  "reasons": [
+    "DB history_complete=false; user full-history response unresolved",
+    "79 ADC-zero samples after watering; recovery physical correctness not verified",
+    "Probe relocated; two locations not verified comparable"
+  ],
+  "production_model": "Persistence",
+  "can_trigger_pump": false,
+  "SG_AI_COMMANDS_ENABLED": "false",
+  "fit_performed": false,
+  "model_files_unchanged": true,
+  "W12_role": "Final independent test only after additional validation/reconciliation and candidate freeze"
+}

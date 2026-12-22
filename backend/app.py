@@ -459,6 +459,9 @@ def create_app(db: Database | None = None, bundle: dict | None = None,
             prediction["raw_output"] = _unpack_json(prediction.get("raw_output"))
             prediction["can_trigger_pump"] = bool(prediction.get("can_trigger_pump"))
         evaluation = _model_evaluation(app.state.ai_bundle)
+        if latest and latest.get('data_origin') == 'real':
+            evaluation = {'selected_model':'persistence','data_origin':'real','horizons':[30,60],
+                          'test_mae':{},'scope':'Baseline giữ nguyên độ ẩm; xem báo cáo đánh giá thực nghiệm. Không dùng mô hình synthetic cho dữ liệu thực.'}
         now_unix = int(datetime.now(timezone.utc).timestamp())
         stats_row = database.one("""SELECT
             COUNT(CASE WHEN actual_ms IS NOT NULL AND reason<>'Reboot' THEN 1 END) AS total_events,
@@ -658,6 +661,8 @@ def create_app(db: Database | None = None, bundle: dict | None = None,
 
     from backend.collection_sessions import install_session_routes
     install_session_routes(app, database, _admin_auth)
+    from backend.real_forecast import install as install_real_forecast
+    install_real_forecast(app, database, _admin_auth)
     return app
 
 

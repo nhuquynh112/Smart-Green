@@ -1,0 +1,19 @@
+{
+  "scope": "Read-only local evidence references; not a new training run",
+  "sha256": {
+    "tools/build_ai_dataset.py": "4836d0a900cc6787a335e4773a3d7c83736bb50aec8c63b790007cbed4756d2e",
+    "ai/smart_green_ai/features.py": "3515a985cd69c2099b5b048cbf374a8ef6983707da0ede508395c3e7cc453fc6",
+    "tools/improve_delta_v2.py": "3eaac1f6e7a122db32134e4de5e3ddbd306d9759db712d2101e6764a1752d943",
+    "tools/improve_delta_v3.py": "03766f55c82faf608db8c228066d1c6ee0a5afef500fa983d490e6b0f422051a",
+    "backend/real_forecast.py": "3707f9f3737762d42c890bd682fa0d2ad8ea1f749f5fed618bf86f2d498003b6",
+    "artifacts/delta-v2-20261203/README.md": "90c1f90c6c5f8f229cf5871c3ae23b217a07c32784976e1dd422ca24d7b79f25",
+    "artifacts/delta-v3-20261203/README.md": "2b77c00c836180e5c9ce9e93ada9bf94ba084388e757e2186d36e173433fe883",
+    "datasets/w11/README.md": "c113668da76ff7f10ed32eabcf07fb38667ec8b38415eff76c34e0cb183cbb20",
+    "datasets/w11-r1/README.md": "31a7cfa6724e1f4a41e8d88ad2b41fc24ffdcc446023b9f791fd6bb822a311eb",
+    "datasets/w11-r2/README.md": "31dc99a61cb5ece246b04de46c63c0cb423248810ee30014781c1ba6e03706d5"
+  },
+  "research_files": {
+    "README.md": "6c984533c570914b09ae4a3ad1dc9362c688b7aa147bdd05243d69b243663dac",
+    "proposed-protocol.json": "f8488b8c54e9eafb1730dea0f65d332bd8e338488782ee04347950d43fd1ca8c"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "session_id": "716106fbaf31811d0e79098ed5a8ade5",
+    "revision": 1,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"W-20261204-015825-7161\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-04T01:58:25.678150+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-04T01:58:25.717491+00:00"
+  },
+  {
+    "session_id": "716106fbaf31811d0e79098ed5a8ade5",
+    "revision": 2,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"W-20261204-015825-7161\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-04T01:58:25+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-04T01:58:29.625038+00:00"
+  },
+  {
+    "session_id": "716106fbaf31811d0e79098ed5a8ade5",
+    "revision": 3,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11-r3\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-04T01:58:25+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-04T09:30:56.748002+00:00"
+  }
+]

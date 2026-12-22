@@ -1,0 +1,270 @@
+--- a/.gitignore
++++ b/.gitignore
+@@ -35,3 +35,6 @@
+ *.swp
+ *.swo
+ *~
++
++# Portable DB backups contain device credentials and must remain local.
++/backups/
+--- a/backend/static/index.html
++++ b/backend/static/index.html
+@@ -48,6 +48,7 @@
+         <div><div class="panel-head" style="margin-bottom:5px"><div><h3 class="panel-title" style="font-size:13px">So sánh mô hình</h3><p id="modelMeta" class="panel-sub">Đang tải thông tin đánh giá…</p></div></div><table class="mae-table"><thead><tr><th>Mô hình</th><th>MAE kiểm thử (điểm %)</th></tr></thead><tbody id="maeBody"><tr><td colspan="2" class="empty">Chưa có báo cáo mô hình</td></tr></tbody></table><p id="evaluationScope" class="help">Chưa có thông tin nguồn đánh giá.</p></div></div>
+     </section>
+     <section class="card ai-card"><details><summary class="panel-title">Phiên thu thực nghiệm</summary><p class="help">Nhật ký này chỉ ghi mốc thu và tưới; không điều khiển bơm. Thời gian nhập theo múi giờ máy đang dùng. Xuất dữ liệu sau khi kết thúc phiên.</p>
++      <p id="sessionMessage" class="help" role="status" aria-live="polite">Chưa chọn phiên đã lưu. Bấm tải danh sách để kiểm tra phiên đang thu.</p>
+       <div class="actions"><button id="sessionAutoStart" class="btn btn-primary">Bắt đầu phiên ngay</button> <button id="sessionAutoFinish" class="btn btn-quiet" disabled>Kết thúc phiên</button></div>
+       <p class="muted">Tự đặt tên, lấy giờ máy chủ và mã hiệu chuẩn. Dữ liệu cảm biến vẫn được lưu khi trang đóng; kết thúc phiên khi em bấm nút. Tưới tay và sự cố cần bổ sung nhật ký, không tự xác nhận lịch sử.</p>
+       <button id="sessionLoad" class="btn btn-quiet">Tải danh sách phiên</button><select id="sessionSelect" class="select" aria-label="Chọn phiên"><option value="">Phiên mới</option></select>
+@@ -56,7 +57,7 @@
+         <label>Bắt đầu<input id="sessionStart" class="input" type="datetime-local" step="1"></label>
+         <label>Kết thúc (để trống khi đang thu)<input id="sessionEnd" class="input" type="datetime-local" step="1"></label>
+         <label>Lần tưới trước phiên kết thúc lúc<input id="sessionPrevious" class="input" type="datetime-local" step="1"></label>
+-      </div><p class="help">Không nhớ lần tưới trước thì để trống. Giữ đúng mã hiệu chuẩn; không tự sửa thông số cảm biến.</p>
++      </div><p class="help">Nếu đã nhập tên và giờ bắt đầu, bấm “Lưu phiên / cập nhật nhật ký” để tạo phiên theo mốc này. Không nhớ lần tưới trước thì để trống. Giữ đúng mã hiệu chuẩn.</p>
+       <label>Mã hiệu chuẩn<input id="sessionCalibration" class="input"></label>
+       <div class="grid hardware-grid" style="margin-top:12px"><label>Tưới bắt đầu<input id="eventStart" class="input" type="datetime-local" step="1"></label><label>Tưới kết thúc<input id="eventEnd" class="input" type="datetime-local" step="1"></label><label>Lượng nước đo được (mL)<input id="eventVolume" class="input" type="number" min="0" step="0.1" placeholder="Không rõ thì để trống"></label><label>Cách tưới<select id="eventMethod" class="select"><option value="hand">Tưới tay</option><option value="pump">Bơm</option></select></label></div>
+       <button id="eventAdd" class="btn btn-quiet">Thêm lần tưới vào nhật ký</button><ul id="sessionEvents"></ul>
+@@ -64,7 +65,7 @@
+       <div class="grid hardware-grid"><label>Thời điểm tác động ánh sáng/sự cố<input id="observationAt" class="input" type="datetime-local" step="1"></label><label>Loại mốc<select id="observationKind" class="select"><option value="shade_start">Bắt đầu che cảm biến</option><option value="shade_end">Bỏ che cảm biến</option><option value="light_change">Đổi nguồn/vị trí chiếu sáng</option><option value="plant_move">Di chuyển cây</option><option value="sensor_move">Di chuyển cảm biến</option><option value="power_loss">Mất điện</option><option value="reset">Reset</option><option value="other">Khác</option></select></label><label>Mô tả<input id="observationNote" class="input" maxlength="1000"></label></div><button id="observationNow" class="btn btn-quiet">Lấy giờ hiện tại</button> <button id="observationAdd" class="btn btn-quiet">Thêm mốc vào nhật ký</button><ul id="sessionObservations"></ul>
+       <label>Ghi chú reset, mất điện, thay đổi vị trí<textarea id="sessionNotes" class="input" maxlength="4000"></textarea></label>
+       <label class="help"><input id="sessionReviewed" type="checkbox"> Đã đối soát nhật ký cho toàn bộ phiên đã kết thúc</label>
+-      <div class="control-row"><button id="sessionSave" class="btn btn-primary">Lưu phiên / cập nhật nhật ký</button><button id="sessionExport" class="btn btn-quiet">Xuất dữ liệu và nhật ký</button></div><p id="sessionMessage" class="help" role="status"></p>
++      <div class="control-row"><button id="sessionSave" class="btn btn-primary">Lưu phiên / cập nhật nhật ký</button><button id="sessionExport" class="btn btn-quiet">Xuất dữ liệu và nhật ký</button></div>
+     </details></section>
+     <section class="grid lower-grid">
+       <article class="card"><div class="panel-head"><div><h2 class="panel-title">Lịch sử chạy bơm</h2><p class="panel-sub">Thời lượng do firmware ghi nhận, chưa xác nhận lưu lượng hoặc chuyển động của bơm</p></div><a id="exportCsv" class="btn btn-quiet export-btn" href="#">⬇ Xuất CSV cảm biến</a></div><div class="stats-grid"><div class="stat-box"><span>Hạn mức trên ESP32</span><strong id="statDaily">—</strong><small id="statDailyNote">Giới hạn an toàn</small></div><div class="stat-box"><span>Tổng lần chạy bơm</span><strong id="statCount">—</strong><small id="statCountNote">Thủ công · Tự động</small></div><div class="stat-box"><span>Tổng thời gian bơm</span><strong id="statDuration">—</strong><small id="statDurationMs">—</small></div><div class="stat-box"><span>Lượng nước ước tính</span><strong id="statWater">—</strong><small id="statFlowNote">—</small></div></div><div class="table-wrap"><table class="data-table"><thead><tr><th>Thời điểm</th><th>Nguồn</th><th>Lý do</th><th>Thời lượng ghi nhận</th></tr></thead><tbody id="eventsBody"><tr><td colspan="4" class="empty">Chưa có sự kiện</td></tr></tbody></table></div></article>
+@@ -175,7 +176,7 @@
+   $('loginBtn').onclick=()=>{if(auth){auth='';sessionStorage.removeItem('sg_auth');$('loginBtn').textContent='Đăng nhập quản trị';notice('Đã đăng xuất quản trị.','ok');}else openLogin();};
+   $('cancelLogin').onclick=()=>$('loginModal').classList.remove('open');
+   $('loginForm').onsubmit=async event=>{event.preventDefault();auth=btoa(`${$('username').value}:${$('password').value}`);try{await api('/api/v1/web/auth/check');sessionStorage.setItem('sg_auth',auth);$('loginModal').classList.remove('open');$('loginBtn').textContent='Đăng xuất quản trị';notice('Đăng nhập quản trị thành công.','ok');await refresh();}catch(e){auth='';sessionStorage.removeItem('sg_auth');notice(e.message,'error');}};
+-  $('deviceSelect').onchange=()=>{selected=$('deviceSelect').value;$('historyComplete').checked=false;$('sessionMessage').textContent='Tải lại danh sách phiên cho thiết bị vừa chọn trước khi chỉnh nhật ký.';$('waterBtn').disabled=true;$('modeBtn').disabled=true;refresh();};
++  $('deviceSelect').onchange=()=>{if(sessionBusy||sessionDirty()){ $('deviceSelect').value=selected;$('sessionMessage').textContent='Lưu nhật ký đang chỉnh sửa và chờ thao tác hoàn tất trước khi đổi thiết bị.';return;}selected=$('deviceSelect').value;$('historyComplete').checked=false;$('sessionMessage').textContent='Tải lại danh sách phiên cho thiết bị vừa chọn trước khi chỉnh nhật ký.';$('waterBtn').disabled=true;$('modeBtn').disabled=true;refresh();};
+   $('modeSelect').onchange=()=>{modeSelectionEdited=true;if(dashboard)render(dashboard);};
+   function setPill(el,text,kind=''){el.textContent=text;el.className=`status-pill ${kind}`;}
+   let lightChart=null;
+@@ -387,6 +388,7 @@
+   $('sessionUnknown').onclick=e=>{const i=e.target?.dataset?.removeUnknown;if(i===undefined||sessionBusy)return;sessionUnknown.splice(Number(i),1);renderJournalLists();$('sessionMessage').textContent='Đã sửa bản nháp; bấm Lưu phiên để lưu thay đổi.';};
+   const sessionDraft=()=>JSON.stringify([$('sessionName').value,$('sessionStart').value,$('sessionEnd').value,$('sessionPrevious').value,$('sessionCalibration').value,$('sessionNotes').value,$('sessionReviewed').checked,sessionEvents,sessionUnknown,sessionObservations]);
+   let savedSessionDraft=null;
++  const sessionDirty=()=>savedSessionDraft!==null&&sessionDraft()!==savedSessionDraft;
+   function acceptSession(row,id){
+     if(sessionDevice!==id)sessionRows=[];
+     sessionDevice=id;sessionRows=sessionRows.filter(r=>r.session_id!==row.session_id).concat(row);
+@@ -397,7 +399,7 @@
+     if(!auth){openLogin();return;}if(sessionBusy)return;
+     const id=selected;if(!id)return;
+     try{
+-      if(action==='start'&&sessionDevice===id&&savedSessionDraft!==null&&sessionDraft()!==savedSessionDraft)throw new Error('Lưu nhật ký đang chỉnh sửa trước khi bắt đầu phiên mới.');
++      if(action==='start'&&sessionDevice===id&&savedSessionDraft!==null&&sessionDraft()!==savedSessionDraft)throw new Error('Biểu mẫu có thay đổi chưa lưu. Bấm “Lưu phiên / cập nhật nhật ký” để lưu tên và giờ đã nhập. Phiên mới chưa được bắt đầu.');
+       if(action==='finish'&&(sessionDevice!==id||!sessionRevision||sessionDraft()!==savedSessionDraft))throw new Error('Lưu các chỉnh sửa nhật ký trước khi kết thúc phiên.');
+       sessionBusy=true;
+       $('sessionAutoStart').disabled=true;$('sessionAutoFinish').disabled=true;
+@@ -425,11 +427,14 @@
+     $('sessionExport').disabled=!row?.end;$('sessionAutoFinish').disabled=!row||!!row.end;renderJournalLists();savedSessionDraft=sessionDraft();
+   }
+   $('sessionLoad').onclick=async()=>{if(!auth){openLogin();return;}if(sessionBusy)return;const id=selected;try{
++    if(sessionDirty()&&!window.confirm('Tải lại sẽ bỏ các chỉnh sửa nhật ký chưa lưu. Chỉ tiếp tục nếu em muốn bỏ bản nháp và lấy bản trên server.'))return;
++    const draftBeforeLoad=sessionDraft();sessionBusy=true;
+     const rows=await api(`/api/v1/web/devices/${encodeURIComponent(id)}/sessions`);if(selected!==id)return;
++    if(sessionDraft()!==draftBeforeLoad)throw new Error('Biểu mẫu vừa thay đổi trong lúc tải. Đã giữ bản nháp; lưu trước khi tải lại.');
+     sessionDevice=id;sessionRows=rows;$('sessionSelect').innerHTML='<option value="">Phiên mới</option>'+rows.map(r=>`<option value="${escapeHtml(r.session_id)}">${escapeHtml(r.name)} · ${r.end?'Đã kết thúc':'Đang thu'}</option>`).join('');
+     const active=rows.find(r=>!r.end);if(active){acceptSession(active,id);}else{fillSession(null);$('sessionSelect').value='';}$('sessionMessage').textContent=active?'Đã tải lại phiên đang thu.':'Chọn Bắt đầu phiên ngay, hoặc nhập nhật ký thủ công cho phiên đã thu.';
+-  }catch(e){$('sessionMessage').textContent=e.message;}};
+-  $('sessionSelect').onchange=()=>{if(sessionBusy)return;fillSession(sessionRows.find(r=>r.session_id===$('sessionSelect').value));};
++  }catch(e){if(selected===id)$('sessionMessage').textContent=e.message;}finally{sessionBusy=false;}};
++  $('sessionSelect').onchange=()=>{if(sessionBusy||sessionDirty()){$('sessionSelect').value=sessionRevision?sessionId:'';$('sessionMessage').textContent='Lưu nhật ký đang chỉnh sửa và chờ thao tác hoàn tất trước khi đổi phiên.';return;}fillSession(sessionRows.find(r=>r.session_id===$('sessionSelect').value));};
+   $('eventAdd').onclick=()=>{try{if(sessionBusy||sessionDevice!==selected)throw new Error('Tải danh sách phiên của thiết bị trước');
+     const a=inputISO('eventStart'),b=inputISO('eventEnd'),v=$('eventVolume').value;
+     if(!a||!b||new Date(a)>new Date(b))throw new Error('Nhập đúng giờ bắt đầu và kết thúc tưới');
+@@ -444,13 +449,18 @@
+   $('sessionSave').onclick=async()=>{if(!auth){openLogin();return;}if(sessionBusy)return;
+     try{if(sessionDevice!==selected||!sessionId)throw new Error('Tải danh sách phiên của thiết bị trước');
+       const id=selected, body={revision:sessionRevision,document:{name:$('sessionName').value.trim(),start:inputISO('sessionStart'),end:inputISO('sessionEnd'),calibration_id:$('sessionCalibration').value.trim(),last_watered_at_before_start:inputISO('sessionPrevious'),events:sessionEvents,unknown_intervals:sessionUnknown,observations:sessionObservations,notes:$('sessionNotes').value,history_complete:$('sessionReviewed').checked}};
++      const submittedDraft=sessionDraft();
+       sessionBusy=true;$('sessionSave').disabled=true;
+       const row=await api(`/api/v1/web/devices/${encodeURIComponent(id)}/sessions/${sessionId}`,{method:'PUT',body:JSON.stringify(body)});
+-      if(selected===id){sessionRows=sessionRows.filter(r=>r.session_id!==row.session_id).concat(row);$('sessionSelect').innerHTML='<option value="">Phiên mới</option>'+sessionRows.map(r=>`<option value="${escapeHtml(r.session_id)}">${escapeHtml(r.name)} · ${r.end?'Đã kết thúc':'Đang thu'}</option>`).join('');$('sessionSelect').value=row.session_id;fillSession(row);$('sessionMessage').textContent='Đã lưu nhật ký. Không gửi lệnh điều khiển thiết bị.';}
++      if(selected===id){sessionRows=sessionRows.filter(r=>r.session_id!==row.session_id).concat(row);$('sessionSelect').innerHTML='<option value="">Phiên mới</option>'+sessionRows.map(r=>`<option value="${escapeHtml(r.session_id)}">${escapeHtml(r.name)} · ${r.end?'Đã kết thúc':'Đang thu'}</option>`).join('');$('sessionSelect').value=row.session_id;
++        if(sessionDraft()===submittedDraft){fillSession(row);$('sessionMessage').textContent=row.end?'Đã lưu nhật ký phiên đã kết thúc.':'Đang thu: tên phiên và giờ bắt đầu đã được lưu.';}
++        else{sessionId=row.session_id;sessionRevision=row.revision;savedSessionDraft=submittedDraft;$('sessionMessage').textContent='Đã lưu bản vừa gửi. Các chỉnh sửa thêm trong lúc chờ vẫn được giữ; bấm Lưu phiên lần nữa.';}
++      }
+     }catch(e){$('sessionMessage').textContent=e.message+' · Chưa xác nhận lưu; giữ bản nháp và thử lại hoặc tải danh sách để đối chiếu.';}
+     finally{sessionBusy=false;$('sessionSave').disabled=false;}
+   };
+   $('sessionExport').onclick=async()=>{if(!auth){openLogin();return;}if(sessionBusy||sessionDevice!==selected||!sessionId)return;
++    if(sessionDirty()){$('sessionMessage').textContent='Lưu các chỉnh sửa nhật ký trước khi xuất để file không thiếu nội dung mới.';return;}
+     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);
+     try{const response=await fetch(`/api/v1/web/devices/${encodeURIComponent(selected)}/sessions/${sessionId}/export`,{headers:basicHeaders(),signal:controller.signal});
+       if(!response.ok){const error=await response.json();throw new Error(error.detail||'Không xuất được dữ liệu');}
+--- a/backend/backup_db.py
++++ b/backend/backup_db.py
+@@ -4,6 +4,7 @@
+ import argparse
+ import json
+ import os
++import uuid
+ from datetime import date, datetime, timezone
+ from decimal import Decimal
+ from pathlib import Path
+@@ -39,7 +40,7 @@
+     output = Path(output_dir) if output_dir is not None else ROOT / "backups"
+     output.mkdir(parents=True, exist_ok=True)
+     stamp = (timestamp or datetime.now(timezone.utc)).astimezone(timezone.utc)
+-    name = stamp.strftime("backup_%Y%m%d_%H%M%S.json")
++    name = stamp.strftime("backup_%Y%m%d_%H%M%S_%f_") + uuid.uuid4().hex + ".json"
+     backup = {
+         "format_version": 1,
+         "created_at": stamp.isoformat(),
+@@ -49,7 +50,12 @@
+         if not db.sqlite:
+             # Keep every table at the same snapshot while telemetry keeps arriving.
+             db.execute_on(conn, "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY")
+-        for table, ordering in TABLES.items():
++        tables = dict(TABLES)
++        # Older databases may not yet have the independent float-status table.
++        exists = db.one_on(conn, "SELECT name FROM sqlite_master WHERE type='table' AND name='float_status'") if db.sqlite else db.one_on(conn, "SELECT to_regclass('float_status') AS name")
++        if exists and exists['name']:
++            tables['float_status'] = 'device_id'
++        for table, ordering in tables.items():
+             backup["tables"][table] = db.all_on(conn, f"SELECT * FROM {table} ORDER BY {ordering}")
+     target = output / name
+     temporary = target.with_suffix(target.suffix + ".tmp")
+--- a/backend/tests/dashboard_controls.test.cjs
++++ b/backend/tests/dashboard_controls.test.cjs
+@@ -9,7 +9,7 @@
+   const requests=[],timers=new Map();let timerId=0;
+   function Chart(element,config){Object.assign(this,config);this.update=()=>{};if(element===el('historyChart'))chart=this;else lightChart=this;}
+   const data={control_limits:{manual_max_ms:1000},device:{device_id:'garden',connected:true,last_seen_at:new Date().toISOString()},latest:{mode:'OFF',water_ok:true,soil_valid:true,clock_ready:true,commissioned:true,received_at:new Date().toISOString(),measured_at:new Date().toISOString()},commands:[]};
+-  const context={Uint8Array,crypto:require('node:crypto').webcrypto,localStorage:{getItem:k=>sharedStorage.get(k)||null,setItem:(k,v)=>sharedStorage.set(k,v),removeItem:k=>sharedStorage.delete(k)},document:{getElementById:el,activeElement:null},window:{Chart},Chart,sessionStorage:{getItem:()=> 'test',setItem(){},removeItem(){}},Date,Number,Math,JSON,encodeURIComponent,AbortController,setTimeout(fn){timers.set(++timerId,fn);return timerId;},clearTimeout(id){timers.delete(id);},setInterval(){},fetch:async(url,options)=>{
++  const context={Uint8Array,crypto:require('node:crypto').webcrypto,localStorage:{getItem:k=>sharedStorage.get(k)||null,setItem:(k,v)=>sharedStorage.set(k,v),removeItem:k=>sharedStorage.delete(k)},document:{getElementById:el,activeElement:null},window:{Chart,confirm:()=>false},Chart,sessionStorage:{getItem:()=> 'test',setItem(){},removeItem(){}},Date,Number,Math,JSON,encodeURIComponent,AbortController,setTimeout(fn){timers.set(++timerId,fn);return timerId;},clearTimeout(id){timers.delete(id);},setInterval(){},fetch:async(url,options)=>{
+     if(url.includes('/sessions')&&sessionHandler)return sessionHandler(url,options);
+     if(options.method==='POST'){posts++;const seq=posts;await new Promise((resolve,reject)=>{finishPost=resolve;requests.push({resolve,reject,body:JSON.parse(options.body)});options.signal.addEventListener('abort',()=>reject(new Error('aborted')));});return {ok:true,status:201,json:async()=>({command_seq:seq})};}
+     if(hangGet)await new Promise((resolve,reject)=>options.signal.addEventListener('abort',()=>reject(new Error('aborted'))));
+@@ -23,7 +23,7 @@
+   source=source.replace('})();',"globalThis.apiTest={render,createCommand,refresh,select(id){selected=id;}};})();");
+   el('waterSeconds').value='0.5';vm.runInNewContext(source,context);context.apiTest.select('garden');
+   const render=context.apiTest.render;context.apiTest.render=d=>{for(const c of d.commands||[]){if(!c.request_id)c.request_id=requests[c.command_seq-1]?.body.request_id;}return render(d);};context.apiTest.render(data);
+-  return {sharedStorage,requests,timers,hangGet(value){hangGet=value;},expire(){for(const fn of [...timers.values()])fn();},failGet(value){getError=value;},chart:()=>chart,lightChart:()=>lightChart,api:context.apiTest,el,data,posts:()=>posts,finish:()=>finishPost()};
++  return {confirm(value){context.window.confirm=()=>value;},sharedStorage,requests,timers,hangGet(value){hangGet=value;},expire(){for(const fn of [...timers.values()])fn();},failGet(value){getError=value;},chart:()=>chart,lightChart:()=>lightChart,api:context.apiTest,el,data,posts:()=>posts,finish:()=>finishPost()};
+ }
+ test('polling preserves an edited mode and OFF blocks WATER',()=>{
+  const s=setup();s.el('modeSelect').value='MANUAL';s.el('modeSelect').onchange();s.api.render(s.data);
+@@ -299,3 +299,47 @@
+  assert.equal(s.el('tankValue').textContent,'Đủ nước');
+  assert.match(s.el('tankStatus').innerHTML,/đã cũ/);
+ });
++
++function journalResponse(value){return {ok:true,status:200,json:async()=>value};}
++function journalRow(){return {session_id:'b'.repeat(32),device_id:'garden',revision:1,name:'W08',start:'2026-11-24T02:50:01Z',end:null,calibration_id:'cal',events:[],unknown_intervals:[],observations:[],notes:'',history_complete:false};}
++test('journal reload and selection preserve unsaved notes; dirty export is blocked',async()=>{
++ const row=journalRow();let calls=0;
++ const s=setup(new Map(),async()=>{calls++;return journalResponse([row]);});
++ await s.el('sessionLoad').onclick();s.el('sessionNotes').value='watering at 10:00';
++ await s.el('sessionLoad').onclick();assert.equal(calls,1);assert.equal(s.el('sessionNotes').value,'watering at 10:00');
++ s.el('sessionSelect').value='';s.el('sessionSelect').onchange();assert.equal(s.el('sessionSelect').value,row.session_id);
++ s.el('deviceSelect').value='other';s.el('deviceSelect').onchange();assert.equal(s.el('deviceSelect').value,'garden');
++ await s.el('sessionExport').onclick();assert.equal(calls,1);assert.match(s.el('sessionMessage').textContent,/Lưu các chỉnh sửa/);
++});
++test('editing during a slow journal save retains the new draft and advances revision',async()=>{
++ const row=journalRow();let complete;const bodies=[];
++ const s=setup(new Map(),async(url,opts)=>{
++  if(opts.method!=='PUT')return journalResponse([row]);
++  const body=JSON.parse(opts.body);bodies.push(body);
++  await new Promise(resolve=>complete=resolve);
++  return journalResponse({...row,...body.document,revision:body.revision+1});
++ });
++ await s.el('sessionLoad').onclick();s.el('sessionNotes').value='first';
++ const first=s.el('sessionSave').onclick();s.el('sessionNotes').value='second';complete();await first;
++ assert.equal(s.el('sessionNotes').value,'second');assert.match(s.el('sessionMessage').textContent,/chỉnh sửa thêm/);
++ const second=s.el('sessionSave').onclick();complete();await second;
++ assert.equal(bodies[1].revision,2);assert.equal(bodies[1].document.notes,'second');
++});
++test('edits during a slow list request are not overwritten',async()=>{
++ let complete;const s=setup(new Map(),async()=>{await new Promise(resolve=>complete=resolve);return journalResponse([journalRow()]);});
++ const pending=s.el('sessionLoad').onclick();s.el('sessionName').value='W08 draft';complete();await pending;
++ assert.equal(s.el('sessionName').value,'W08 draft');assert.match(s.el('sessionMessage').textContent,/giữ bản nháp/);
++});
++test('starting with edited fields gives explicit manual-save instructions',async()=>{
++ let calls=0;const s=setup(new Map(),async()=>{calls++;return journalResponse([]);});
++ await s.el('sessionLoad').onclick();s.el('sessionName').value='W08';
++ await s.el('sessionAutoStart').onclick();assert.equal(calls,1);assert.match(s.el('sessionMessage').textContent,/Phiên mới chưa được bắt đầu/);
++ const html=fs.readFileSync('backend/static/index.html','utf8');
++ assert.ok(html.indexOf('id="sessionMessage"')<html.indexOf('id="sessionAutoStart"'));
++});
++test('explicit discard permits loading server journal after a revision conflict',async()=>{
++ let calls=0;const s=setup(new Map(),async()=>{calls++;return journalResponse([journalRow()]);});
++ await s.el('sessionLoad').onclick();s.el('sessionNotes').value='draft to discard';
++ s.confirm(true);await s.el('sessionLoad').onclick();
++ assert.equal(calls,2);assert.equal(s.el('sessionNotes').value,'');
++});
+--- a/backend/tests/test_api.py
++++ b/backend/tests/test_api.py
+@@ -479,7 +479,7 @@
+     from backend.backup_db import TABLES, create_backup
+ 
+     path = create_backup(db, tmp_path, datetime(2026, 11, 9, 12, 34, 56, tzinfo=timezone.utc))
+-    assert path.name == "backup_20261109_123456.json"
++    assert path.name.startswith("backup_20261109_123456_000000_") and path.suffix == ".json"
+     payload = json.loads(path.read_text(encoding="utf-8"))
+     assert set(payload["tables"]) == set(TABLES)
+     assert payload["tables"]["devices"][0]["device_id"] == DEVICE
+@@ -566,6 +566,11 @@
+         def execute_on(self, conn, sql):
+             self.calls.append(sql)
+ 
++        def one_on(self, conn, sql):
++            assert self.calls[0] == "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY"
++            self.calls.append(sql)
++            return {'name': None}
++
+         def all_on(self, conn, sql):
+             assert self.calls[0] == "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY"
+             self.calls.append(sql)
+@@ -573,7 +578,7 @@
+ 
+     db = SnapshotDatabase()
+     create_backup(db, tmp_path)
+-    assert len(db.calls) == 1 + len(TABLES)
++    assert len(db.calls) == 2 + len(TABLES)
+ 
+ 
+ @pytest.mark.parametrize("flow", [None, "invalid", "nan", "0", "-1"])
+--- /dev/null
++++ b/backend/tests/test_backup_integrity.py
+@@ -0,0 +1,34 @@
++import json
++from datetime import datetime, timezone
++from backend.backup_db import create_backup
++from backend.database import Database
++from backend.app import create_app
++
++
++def test_backup_same_timestamp_preserves_both_snapshots(tmp_path):
++    db=Database('sqlite:///:memory:')
++    try:
++        db.ensure_device('garden','test','cal')
++        stamp=datetime(2026,11,24,tzinfo=timezone.utc)
++        first=create_backup(db,tmp_path,stamp)
++        original=first.read_bytes()
++        db.ensure_device('second','test','cal')
++        second=create_backup(db,tmp_path,stamp)
++        assert first!=second and first.read_bytes()==original
++        assert len(json.loads(first.read_text())['tables']['devices'])==1
++        assert len(json.loads(second.read_text())['tables']['devices'])==2
++    finally:
++        db.close()
++
++
++def test_backup_includes_float_status_when_installed(tmp_path):
++    db=Database('sqlite:///:memory:')
++    try:
++        db.ensure_device('garden','test','cal')
++        create_app(db=db)
++        db.execute('INSERT INTO float_status VALUES(?,?,?,?,?,?)',('garden','boot',30000,0,'2026-11-24T03:00:00Z','2026-11-24T03:00:00Z'))
++        backup=json.loads(create_backup(db,tmp_path).read_text())
++        assert backup['tables']['float_status'][0]['tank_ok']==0
++        assert backup['tables']['telemetry']==[]
++    finally:
++        db.close()

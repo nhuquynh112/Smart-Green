@@ -1,0 +1,13 @@
+{
+  "datasets/w11-r4/reviewed/journal-reviewed.json": "24d3ebacadd8514de85d24c6a0873b47284af64904c37ebb426ccbae34ab210c",
+  "datasets/w11-r4/reviewed/user-confirmation.json": "ef22d8df2db7bc787fe16b98b6accf3dfb7550400f376be7e7b93dac35fd153d",
+  "datasets/w11-r4/reviewed/README.md": "0ab01ed7173ff1ccbf97a5aa90250868fcc768186f2e65d963260b2b24d13017",
+  "datasets/w11-r4/reviewed/quality.json": "472edca70b5f5c6a67449d4688c0f337a9f3f2a56b216ad21a75c15274b23491",
+  "datasets/w11-r4/reviewed/eligible-windows-30.csv": "72a382f85c01597430bb58a291ebecdac7fef8ade16a375ecb57c93e55ff3ee3",
+  "datasets/w11-r4/reviewed/minutes-reviewed.csv": "7c6fc2fb3b4c9cc0ae673e472c1d38f987756697e9032fe42d0b0086a0204a4d",
+  "datasets/w11-r4/reviewed/eligible-windows-60.csv": "514744dc511e178849ad6c2f18ef853080008c3d6387f27e2a0319ce3b1e6f98",
+  "datasets/w11-r4/journal-original.json": "7d202530f63cfbc861535f976056301342ffbdff247e734a649d0bcddaea5620",
+  "datasets/w11-r4/telemetry.jsonl": "dcb3a60b338d43afcc6531c6c4365221a564ea10043a44cb4f6eed6e0b90921e",
+  "tools/review_w11_r4.py": "d10f32a267c660f706ca2ba6acf316126d6844d3b835c7990c4bc7cfc65fe74c",
+  "artifacts/w11-r4-evaluation-20261206/metrics.csv": "6b7e831efb0d96379f6a9e2caea7fe99b27fa9ea85fe4c3506320687c0c5105a"
+}

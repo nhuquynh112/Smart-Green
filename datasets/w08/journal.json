@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "device_id": "garden-01",
+  "calibration_id": "soil-2511-979",
+  "data_origin": "real",
+  "coverage_start": "2026-11-24T02:50:01+00:00",
+  "coverage_end": "2026-11-24T06:22:13.019822+00:00",
+  "history_complete": false,
+  "last_watered_at_before_start": null,
+  "events": [
+    {
+      "actual_ms": null,
+      "ended_at": "2026-11-24T06:16:45.000Z",
+      "event_id": "17dbdfb821b41392629c2b853531fe9d",
+      "method": "hand",
+      "started_at": "2026-11-24T06:15:08.000Z",
+      "volume_ml": 20
+    }
+  ],
+  "unknown_intervals": [],
+  "observations": [],
+  "notes": ""
+}

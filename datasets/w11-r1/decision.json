@@ -1,0 +1,12 @@
+{
+  "status": "DATA_REVIEW_COMPLETE_VALIDATION_AVAILABLE",
+  "leading_candidate": "ridge_light",
+  "selected_for_deployment": null,
+  "freeze_ready": false,
+  "reason": "Overall validation gain, but first temporal third degrades 14.15%/26.02%; one watering cycle only. No claim of stable cross-cycle superiority.",
+  "production_model": "Persistence",
+  "can_trigger_pump": false,
+  "SG_AI_COMMANDS_ENABLED": "false",
+  "W12": "Untouched final independent test only after model/protocol freeze",
+  "fit_performed": false
+}

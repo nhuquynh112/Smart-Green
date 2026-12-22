@@ -1,0 +1,309 @@
+{
+  "rows": 2898,
+  "boots": {
+    "43bf08cc85142607": 2898
+  },
+  "calibrations": {
+    "soil-2511-979": 2898
+  },
+  "duplicate_identity": 0,
+  "invalid_soil": 79,
+  "invalid_air": 0,
+  "adc_zero": 79,
+  "soil_below_wet979": 79,
+  "light_saturated": 1267,
+  "pump_on_samples": 0,
+  "received_at": {
+    "first": "2026-11-30 06:06:16.747041+00:00",
+    "last": "2026-12-01 06:14:51.622205+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.002068,
+    "gaps_over90": []
+  },
+  "timestamp": {
+    "first": "2026-11-30 06:06:15+00:00",
+    "last": "2026-12-01 06:14:50+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.0,
+    "gaps_over90": []
+  },
+  "ranges": {
+    "soil_pct": {
+      "min": 0.261097,
+      "max": 19.12533,
+      "missing": 79
+    },
+    "soil_raw": {
+      "min": 0,
+      "max": 2507,
+      "missing": 0
+    },
+    "temperature_c": {
+      "min": 31.0,
+      "max": 32.6,
+      "missing": 0
+    },
+    "humidity_pct": {
+      "min": 61.1,
+      "max": 74.6,
+      "missing": 0
+    },
+    "light_raw": {
+      "min": 944,
+      "max": 4095,
+      "missing": 0
+    }
+  },
+  "soil_jumps_over20pp": [],
+  "duration_seconds": 86947.0,
+  "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+  "revision": 6,
+  "history_complete": false,
+  "active_sessions": 0,
+  "sequence_gaps": 0,
+  "missing_internal_samples_by_sequence": 0,
+  "internal_missing_rate_pct": 0.0,
+  "invalid_soil_pct": 2.7260179434092477,
+  "uptime_decreases": 0,
+  "mode_counts": {
+    "OFF": 2898
+  },
+  "fault_counts": {
+    "clock_fault": 0,
+    "storage_fault": 0
+  },
+  "clock_not_ready": 0,
+  "received_minus_measured_seconds": {
+    "min": 0.464665,
+    "median": 2.499798,
+    "max": 8.117093
+  },
+  "first_sample": {
+    "device_id": "garden-01",
+    "boot_id": "43bf08cc85142607",
+    "sample_seq": 5,
+    "uptime_ms": 119650,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-11-30 06:06:16.747041+00:00",
+    "soil_raw": 2352,
+    "soil_pct": 10.37859,
+    "soil_valid": true,
+    "temperature_c": 31.6,
+    "humidity_pct": 65.9,
+    "air_valid": true,
+    "light_raw": 3346,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-11-30 06:06:15+00:00",
+    "pump_on": false
+  },
+  "last_sample": {
+    "device_id": "garden-01",
+    "boot_id": "43bf08cc85142607",
+    "sample_seq": 2902,
+    "uptime_ms": 87032737,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-01 06:14:51.622205+00:00",
+    "soil_raw": 2416,
+    "soil_pct": 6.201045,
+    "soil_valid": true,
+    "temperature_c": 32.4,
+    "humidity_pct": 65.0,
+    "air_valid": true,
+    "light_raw": 3398,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-12-01 06:14:50+00:00",
+    "pump_on": false
+  },
+  "adc_zero_runs": [
+    {
+      "first": "2026-11-30T15:38:15+07:00",
+      "last": "2026-11-30T16:17:15+07:00",
+      "n": 79,
+      "span_seconds": 2340.0,
+      "previous": {
+        "measured_at": "2026-11-30 08:37:45+00:00",
+        "soil_raw": 2218,
+        "soil_pct": 19.12533
+      },
+      "next": {
+        "measured_at": "2026-11-30 09:17:45+00:00",
+        "soil_raw": 2478,
+        "soil_pct": 2.154047
+      }
+    }
+  ],
+  "all_sensor_ranges": {
+    "soil_pct": {
+      "min": 0.261097,
+      "max": 19.12533,
+      "missing": 79
+    },
+    "soil_raw": {
+      "min": 0,
+      "max": 2507,
+      "missing": 0
+    },
+    "temperature_c": {
+      "min": 31.0,
+      "max": 32.6,
+      "missing": 0
+    },
+    "humidity_pct": {
+      "min": 61.1,
+      "max": 74.6,
+      "missing": 0
+    },
+    "light_raw": {
+      "min": 944,
+      "max": 4095,
+      "missing": 0
+    }
+  },
+  "movement_step": {
+    "measured_at": "2026-11-30 15:13:47+00:00",
+    "soil_raw": 2337,
+    "soil_pct": 11.3577,
+    "delta_pp": 8.942556999999999,
+    "delta_adc": -137.0
+  },
+  "stability_after_move": {
+    "first": "2026-11-30T22:13:47+07:00",
+    "confirmed_at": "2026-11-30T22:23:17+07:00",
+    "range_pp": 1.1096599999999999,
+    "max_step_pp": 0.7180099999999996,
+    "rule": "20 consecutive valid samples; gaps <=45s; range <=2pp; step <=1pp. Signal stability only, not physical accuracy."
+  },
+  "stability_after_fault": {
+    "first": "2026-11-30T16:18:16+07:00",
+    "confirmed_at": "2026-11-30T16:27:45+07:00",
+    "range_pp": 0.783289,
+    "max_step_pp": 0.522193,
+    "rule": "20 consecutive valid samples; gaps <=45s; range <=2pp; step <=1pp. Signal stability only, not physical accuracy."
+  },
+  "sample_time_span_seconds": 86915.0,
+  "boundary_seconds_before_first_sample": 26.0,
+  "boundary_seconds_after_last_sample": 6.0,
+  "adc_formula_max_error_pp": 5.013054829916541e-06,
+  "strict_minute_quality": {
+    "input_rows": 2898,
+    "rows_without_selected_time": 0,
+    "output_minutes": 1448,
+    "excluded_minutes": 1448,
+    "exclusions": {
+      "unreviewed_watering_history": 1448,
+      "unknown_previous_watering": 149,
+      "watering_minute": 1
+    },
+    "time_basis": "device_timestamp",
+    "as_of": "2026-12-01T06:14:56+00:00",
+    "time_proxy": false,
+    "data_origin": "real",
+    "feature_version": "v2-watering-events",
+    "automatic_irrigation_approved": false,
+    "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering."
+  },
+  "conditional_minute_quality": {
+    "input_rows": 2898,
+    "rows_without_selected_time": 0,
+    "output_minutes": 1448,
+    "excluded_minutes": 190,
+    "exclusions": {
+      "unknown_previous_watering": 149,
+      "watering_minute": 1,
+      "invalid_soil_sensor": 40
+    },
+    "time_basis": "device_timestamp",
+    "as_of": "2026-12-01T06:14:56+00:00",
+    "time_proxy": false,
+    "data_origin": "real",
+    "feature_version": "v2-watering-events",
+    "automatic_irrigation_approved": false,
+    "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering."
+  },
+  "window_counts": [
+    {
+      "segment": "strict_original_journal",
+      "horizon": 30,
+      "control": 0,
+      "common": 0,
+      "no_saturation": 0
+    },
+    {
+      "segment": "conditional_technical_unsplit_DO_NOT_USE",
+      "horizon": 30,
+      "control": 1211,
+      "common": 1211,
+      "no_saturation": 481
+    },
+    {
+      "segment": "before_move_recovered",
+      "horizon": 30,
+      "control": 299,
+      "common": 299,
+      "no_saturation": 160
+    },
+    {
+      "segment": "after_move_new_position",
+      "horizon": 30,
+      "control": 845,
+      "common": 845,
+      "no_saturation": 258
+    },
+    {
+      "segment": "strict_original_journal",
+      "horizon": 60,
+      "control": 0,
+      "common": 0,
+      "no_saturation": 0
+    },
+    {
+      "segment": "conditional_technical_unsplit_DO_NOT_USE",
+      "horizon": 60,
+      "control": 1181,
+      "common": 1181,
+      "no_saturation": 451
+    },
+    {
+      "segment": "before_move_recovered",
+      "horizon": 60,
+      "control": 269,
+      "common": 269,
+      "no_saturation": 130
+    },
+    {
+      "segment": "after_move_new_position",
+      "horizon": 60,
+      "control": 815,
+      "common": 815,
+      "no_saturation": 228
+    }
+  ],
+  "window_exclusions": {
+    "30": {
+      "conditional_eligible": 1144,
+      "unknown_pre_session_watering": 149,
+      "probe_movement_or_stabilization_guard": 57,
+      "incomplete_15min_history_or_horizon_boundary": 45,
+      "adc_fault_in_history_or_target_path": 42,
+      "post_fault_stabilization_guard": 10,
+      "crosses_watering": 1
+    },
+    "60": {
+      "conditional_eligible": 1084,
+      "unknown_pre_session_watering": 149,
+      "probe_movement_or_stabilization_guard": 87,
+      "incomplete_15min_history_or_horizon_boundary": 75,
+      "adc_fault_in_history_or_target_path": 42,
+      "post_fault_stabilization_guard": 10,
+      "crosses_watering": 1
+    }
+  }
+}

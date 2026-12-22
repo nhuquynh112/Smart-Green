@@ -1,0 +1,17 @@
+{
+  "datasets/w11-r4/minutes-strict.csv": "9cb4ebe943632ff60762559b7edf8fa8ee23ef1319cb597956ada14755d9b99f",
+  "datasets/w11-r4/minutes-conditional.csv": "7c6fc2fb3b4c9cc0ae673e472c1d38f987756697e9032fe42d0b0086a0204a4d",
+  "datasets/w11-r4/soil-steps-over5pp.csv": "4940c9479a53818a42c215383c5f5481c1f59e4320ebc24153999c0942bcc938",
+  "datasets/w11-r4/README.md": "3cb50b3a719ca019737987155cc3e614ad72120643295217d17a10c994f6069d",
+  "datasets/w11-r4/quality.json": "edd74534dd6016d9038a75610f6c6301341c45e93bfa0dde8899f3b497155e87",
+  "datasets/w11-r4/telemetry-raw.jsonl": "8382175c76a1456507b5ad5dcbe24c768f3dcebbbd3f61ae03cc848d15c6bbac",
+  "datasets/w11-r4/window-ledger-60.csv": "f7485ff1221a4f26b9e368bcefbe468327c95764f3e99dbe3a56df3163b4cd6b",
+  "datasets/w11-r4/session.json": "ec78d51dca7eb7a37c0e6b338f598422183d5b499995367017260a6724631e4f",
+  "datasets/w11-r4/telemetry.jsonl": "dcb3a60b338d43afcc6531c6c4365221a564ea10043a44cb4f6eed6e0b90921e",
+  "datasets/w11-r4/window-ledger-30.csv": "eb2987881883addabcb4b7ad7f385e7975298be931d2c3573f7db91b22ec28e3",
+  "datasets/w11-r4/revisions.json": "f9731b74c38fa4b12609ad881209dcef8a26906a6132a73c550e6a0e2e5de60e",
+  "datasets/w11-r4/device-events.json": "074b53a5c1189838b8e19bf3bf9727a7ed1d124723df343fb4f7e3e4803387ad",
+  "datasets/w11-r4/journal-original.json": "7d202530f63cfbc861535f976056301342ffbdff247e734a649d0bcddaea5620",
+  "datasets/w11-r4/database-snapshot.json": "20388edea4053af377a99b28df885c8679d47b95ddc0c6eae621bce69c70137f",
+  "tools/audit_w11_r4.py": "369ff3c7f94209fa1ff4c5b1a9a6b24e138a360a4addbf16ba7a6d8ccd8a3dc8"
+}

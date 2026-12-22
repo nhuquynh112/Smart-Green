@@ -1,0 +1,19 @@
+{
+  "role": "additional_validation_not_final_test",
+  "fit_performed": false,
+  "can_trigger_pump": false,
+  "SG_AI_COMMANDS_ENABLED": "false",
+  "production_model": "Persistence",
+  "prior_watering_unknown": true,
+  "soil_unit": "relative calibrated percent; not VWC",
+  "history_minutes": 15,
+  "horizons": [
+    30,
+    60
+  ],
+  "no_interpolation": true,
+  "pre_water_jump": "16:36:44 -5.81 pp; user reports no action; unresolved cause; prewatering excluded for unknown prior history",
+  "start_uncertainty": "13 seconds earlier than original diary; both times fall in same minute; estimated sensor response onset only",
+  "selection": "No automatic promotion; W12 remains untouched",
+  "review_source": "user confirmation; derived journal only; DB history_complete remains false"
+}

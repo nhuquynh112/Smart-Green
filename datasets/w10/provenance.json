@@ -1,0 +1,8 @@
+{
+  "snapshot_sha256": "29037f13fd37bd48f4a2d315acb3aa344c3df32eee35c4b8a3e49a94e80d3d26",
+  "captured_at": "2026-11-29T03:47:58.931351+00:00",
+  "selection": "received_at >= start and < end; measured_at for minute bins",
+  "SG_AI_COMMANDS_ENABLED": "false",
+  "source": "PostgreSQL repeatable-read read-only transaction",
+  "database_modified": false
+}

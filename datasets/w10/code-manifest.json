@@ -1,0 +1,7 @@
+{
+  "tools/audit_w10.py": "be9f6dd99bcf1b021d35aae329381c76429795eace41769e94f6b8fe83717bb9",
+  "tools/train_w10.py": "8c8d1cf1f6292888340bea20944762b26b0ce4599426224694cf61b8d5309845",
+  "tools/review_w10_segments.py": "2cd3ccefa098a682e7f2ce0975d36fcf35a8edf257578fbe7de84ab1d322b337",
+  "tools/report_w10.py": "816483444819a0a1f9081e4962a6ed088e44489e3e79b0ef32b799ea19ce0704",
+  "tools/tests/test_w10_audit.py": "87a6a91184e6cbde0932ba24c72f2719c8b20c22d226172d3c6cf38872bbc55d"
+}

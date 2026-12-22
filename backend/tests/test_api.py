@@ -479,7 +479,7 @@ def test_json_database_backup_contains_all_five_tables(db, tmp_path):
     from backend.backup_db import TABLES, create_backup
 
     path = create_backup(db, tmp_path, datetime(2026, 11, 9, 12, 34, 56, tzinfo=timezone.utc))
-    assert path.name == "backup_20261109_123456.json"
+    assert path.name.startswith("backup_20261109_123456_000000_") and path.suffix == ".json"
     payload = json.loads(path.read_text(encoding="utf-8"))
     assert set(payload["tables"]) == set(TABLES)
     assert payload["tables"]["devices"][0]["device_id"] == DEVICE
@@ -566,6 +566,11 @@ def test_postgres_backup_selects_snapshot_before_reading_tables(tmp_path):
         def execute_on(self, conn, sql):
             self.calls.append(sql)
 
+        def one_on(self, conn, sql):
+            assert self.calls[0] == "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY"
+            self.calls.append(sql)
+            return {'name': None}
+
         def all_on(self, conn, sql):
             assert self.calls[0] == "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY"
             self.calls.append(sql)
@@ -573,7 +578,7 @@ def test_postgres_backup_selects_snapshot_before_reading_tables(tmp_path):
 
     db = SnapshotDatabase()
     create_backup(db, tmp_path)
-    assert len(db.calls) == 1 + len(TABLES)
+    assert len(db.calls) == 2 + len(TABLES)
 
 
 @pytest.mark.parametrize("flow", [None, "invalid", "nan", "0", "-1"])

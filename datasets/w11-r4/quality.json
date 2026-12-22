@@ -1,0 +1,178 @@
+{
+  "rows": 2974,
+  "boots": {
+    "b1edae7428eacb81": 2974
+  },
+  "calibrations": {
+    "soil-2511-979": 2974
+  },
+  "duplicate_identity": 0,
+  "invalid_soil": 0,
+  "invalid_air": 0,
+  "adc_zero": 0,
+  "soil_below_wet979": 0,
+  "light_saturated": 1638,
+  "pump_on_samples": 0,
+  "received_at": {
+    "first": "2026-12-05 04:14:06.901463+00:00",
+    "last": "2026-12-06 05:00:42.762411+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.004738,
+    "gaps_over90": []
+  },
+  "timestamp": {
+    "first": "2026-12-05 04:14:05+00:00",
+    "last": "2026-12-06 05:00:41+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.0,
+    "gaps_over90": []
+  },
+  "ranges": {
+    "soil_pct": {
+      "min": 1.697128,
+      "max": 40.99217,
+      "missing": 0
+    },
+    "soil_raw": {
+      "min": 1883,
+      "max": 2485,
+      "missing": 0
+    },
+    "temperature_c": {
+      "min": 24.4,
+      "max": 32.7,
+      "missing": 0
+    },
+    "humidity_pct": {
+      "min": 59.8,
+      "max": 89.7,
+      "missing": 0
+    },
+    "light_raw": {
+      "min": 937,
+      "max": 4095,
+      "missing": 0
+    }
+  },
+  "soil_jumps_over20pp": [
+    {
+      "at": "2026-12-05 04:19:36.887281+00:00",
+      "previous": 2.023499,
+      "current": 40.99217
+    }
+  ],
+  "session_duration_seconds": 89244.0,
+  "observed_span_seconds": 89196.0,
+  "active_sessions": 0,
+  "database_history_complete": false,
+  "sequence_missing": 0,
+  "uptime_decreases": 0,
+  "interval_max_seconds": 31.0,
+  "mode_counts": {
+    "OFF": 2974
+  },
+  "fault_counts": {
+    "clock_fault": 0,
+    "storage_fault": 0
+  },
+  "received_delay_seconds": {
+    "min": 0.326974,
+    "median": 2.3403665,
+    "max": 12.768392
+  },
+  "first_sample": {
+    "device_id": "garden-01",
+    "boot_id": "b1edae7428eacb81",
+    "sample_seq": 15,
+    "uptime_ms": 419145,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-05 04:14:06.901463+00:00",
+    "soil_raw": 2480,
+    "soil_pct": 2.023499,
+    "soil_valid": true,
+    "temperature_c": 32.6,
+    "humidity_pct": 65.8,
+    "air_valid": true,
+    "light_raw": 2118,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-12-05 04:14:05+00:00",
+    "pump_on": false
+  },
+  "last_sample": {
+    "device_id": "garden-01",
+    "boot_id": "b1edae7428eacb81",
+    "sample_seq": 2988,
+    "uptime_ms": 89612768,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-06 05:00:42.762411+00:00",
+    "soil_raw": 2357,
+    "soil_pct": 10.05222,
+    "soil_valid": true,
+    "temperature_c": 29.2,
+    "humidity_pct": 66.9,
+    "air_valid": true,
+    "light_raw": 2789,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-12-06 05:00:41+00:00",
+    "pump_on": false
+  },
+  "strict_minute_quality": {
+    "input_rows": 2974,
+    "rows_without_selected_time": 0,
+    "output_minutes": 1487,
+    "excluded_minutes": 1487,
+    "exclusions": {
+      "unreviewed_watering_history": 1487,
+      "unknown_previous_watering": 5,
+      "watering_minute": 1
+    },
+    "time_basis": "device_timestamp",
+    "as_of": "2026-12-06T05:01:01+00:00",
+    "time_proxy": false,
+    "data_origin": "real",
+    "feature_version": "v2-watering-events",
+    "automatic_irrigation_approved": false,
+    "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering."
+  },
+  "conditional_minute_quality": {
+    "input_rows": 2974,
+    "rows_without_selected_time": 0,
+    "output_minutes": 1487,
+    "excluded_minutes": 6,
+    "exclusions": {
+      "unknown_previous_watering": 5,
+      "watering_minute": 1
+    },
+    "time_basis": "device_timestamp",
+    "as_of": "2026-12-06T05:01:01+00:00",
+    "time_proxy": false,
+    "data_origin": "real",
+    "feature_version": "v2-watering-events",
+    "automatic_irrigation_approved": false,
+    "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering."
+  },
+  "window_counts": [
+    {
+      "horizon": 30,
+      "strict": 0,
+      "conditional_control": 1436,
+      "conditional_light": 1436,
+      "conditional_no_saturation": 497
+    },
+    {
+      "horizon": 60,
+      "strict": 0,
+      "conditional_control": 1406,
+      "conditional_light": 1406,
+      "conditional_no_saturation": 467
+    }
+  ]
+}

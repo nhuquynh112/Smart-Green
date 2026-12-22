@@ -1,0 +1,12 @@
+{
+  "datasets/w11-r1/minutes-reviewed.csv": "dedf6ee3c99e82001b6b83d248489177e7601591dec93755104668d14c58358d",
+  "datasets/w11-r2/minutes-reviewed.csv": "105715c04b42512a9700645fce6ff45960c108c6e54be4e1d4bed4d7e8e6840b",
+  "datasets/w11-r3/reviewed/minutes-reviewed.csv": "75c21fcde34b886ed34509a2632baf29976b54cee34c6447d17d47ffb42e1c75",
+  "datasets/w11-r4/reviewed/minutes-reviewed.csv": "7c6fc2fb3b4c9cc0ae673e472c1d38f987756697e9032fe42d0b0086a0204a4d",
+  "docs/w11-r1-r4-summary-20261206/metrics.csv": "498eac61c2392f19170870687843fdb3c486973a4d9fb1b156ab3dd244fbf4f2",
+  "docs/w11-r1-r4-summary-20261206/cycle-metrics.csv": "e43795b07f596c1d75d4c4be21571aab2098feaef504f25bdfb627f160f894ef",
+  "docs/w11-r1-r4-summary-20261206/predictions.csv": "b2a2b012b9a2edf97df1b516f4bb30574c6d9f5047b99992b2de8a9cf395045e",
+  "docs/w11-r1-r4-summary-20261206/README.md": "c1943995a45f92f3737ef266c45e8688cd7c99d1c94cf1178486031905fb0a62",
+  "docs/w11-r1-r4-summary-20261206/protocol.json": "eb824c7986e93f0650ae1982c08a797264e0f3495fda68144fada7d1b8f1934c",
+  "tools/summarize_w11_repeats.py": "3238e6cd233c024c1e933c5b21814b101c9ce068fd35027131651e32b9614088"
+}

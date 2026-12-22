@@ -1,0 +1,8 @@
+{
+  "snapshot": "artifacts/w11-r2-audit-20261203/database-snapshot.json",
+  "snapshot_sha256": "1b2ecf1fa74fc69f1c6cec5d309f3162c7a475fe55f3acbe75bbc8d3b25e19fc",
+  "captured_at": "2026-12-03T09:11:20.658212+00:00",
+  "raw_modified": false,
+  "database_modified": false,
+  "selection": "received_at >= session.start and < end; device timestamps for closed minute bins"
+}

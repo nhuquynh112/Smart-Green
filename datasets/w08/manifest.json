@@ -1,0 +1,10 @@
+{
+  "device-events.json": "074b53a5c1189838b8e19bf3bf9727a7ed1d124723df343fb4f7e3e4803387ad",
+  "journal-reviewed.json": "935381a3241c5e35b568f4b5be9f09946630fb6e82714392005fa7f18753e55c",
+  "journal.json": "935381a3241c5e35b568f4b5be9f09946630fb6e82714392005fa7f18753e55c",
+  "provenance.json": "58445d3d885c46a4a8b5f519b25d815e2968b295feb1867362d8ce2b08ce6e0a",
+  "quality.json": "eb2535ced70bdb3f9345e0f6bb78bcd90ab7e5edf195dce3f936cf1903d03fe8",
+  "session.json": "380f56119861ffcff1ffbf25f7311252366fac51dd8fc4f4f6c890889f758575",
+  "telemetry.jsonl": "bf0ded902ccb8f965ebb2a1e07baf035d40ec671be3c5d28a3d4865c7be06c04",
+  "user-confirmation.json": "a77dcefe6c199f0c80d45201950022ef6bb660a008648e85997e248a50a4044a"
+}

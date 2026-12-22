@@ -1,0 +1,33 @@
+{
+  "role": "validation_diagnostics_only_pending_review",
+  "can_trigger_pump": false,
+  "production_changed": false,
+  "fit_performed": false,
+  "strict_history_complete": false,
+  "conditional_assumption": "Only the recorded watering occurred. Unverified; cannot authorize selection.",
+  "volume_unknown": true,
+  "pre_session_history_unknown": true,
+  "position_compatibility_unverified": true,
+  "segments": {
+    "before_move_recovered": [
+      "2026-11-30 09:28:00+00:00",
+      "2026-11-30 15:12:00+00:00"
+    ],
+    "after_move_new_position": [
+      "2026-11-30 15:24:00+00:00",
+      "2026-12-01 06:14:00+00:00"
+    ]
+  },
+  "pre_move_disposition": "Recovered ADC after unhandled zero fault; physical correctness unverified; diagnostic only.",
+  "post_move_disposition": "Retain and evaluate separately at new position; no claim of equivalence to original probe position.",
+  "stabilization_rule": "Fixed 10min practical guard with 20-sample range/step diagnostics; chosen from signal evidence before model scoring, not optimized using residuals.",
+  "no_interpolation": true,
+  "history_minutes": 15,
+  "horizons": [
+    30,
+    60
+  ],
+  "comparison": "Same common light-available rows for all models; additional no-saturation sensitivity. Never pool positions for selection.",
+  "selection_gate": "No model selection until watering history and physical segment validity reconciled; one compromised cycle cannot establish robustness.",
+  "candidate_manifest_sha256": "8ef8fa80228f9b8dd78fe204e239e0b2744254a022b320cb280346c2f77de4b4"
+}

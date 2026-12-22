@@ -1,0 +1,15 @@
+{
+  "role": "development_training_candidate_not_independent_holdout",
+  "cycle_id": "garden-01-water-ended-20261124T085809Z",
+  "same_cycle_as": "W08-R1 after last watering",
+  "model_fit_performed": false,
+  "model_selection_performed": false,
+  "production_changed": false,
+  "future_split": {
+    "W10": "new-cycle training",
+    "W11": "new-cycle validation",
+    "W12": "prospective test after freeze"
+  },
+  "can_trigger_pump": false,
+  "snapshot_sha256": "9473838f049899976ef6dd329111346b7abbb946044befe59c905000bcf127cb"
+}

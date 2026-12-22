@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "device_id": "garden-01",
+  "calibration_id": "soil-2511-979",
+  "data_origin": "real",
+  "coverage_start": "2026-12-01T07:16:13+00:00",
+  "coverage_end": "2026-12-02T07:04:17+00:00",
+  "history_complete": true,
+  "last_watered_at_before_start": null,
+  "events": [
+    {
+      "actual_ms": null,
+      "ended_at": "2026-12-01T12:03:10.000Z",
+      "event_id": "1051416cd539dbfd7976232709f416f7",
+      "method": "hand",
+      "started_at": "2026-12-01T12:02:45+00:00",
+      "volume_ml": 30
+    }
+  ],
+  "unknown_intervals": [],
+  "observations": [],
+  "notes": "Derived review 2026-12-02: user confirmed no other actions; reported seconds mistaken and authorized documenting onset at soil rise. Start 19:02:45 UTC+07 is estimated from first responding sample, not exact physical watering time. Original DB unchanged. Prior watering remains unknown."
+}

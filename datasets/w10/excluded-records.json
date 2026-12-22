@@ -1,0 +1,49 @@
+[
+  {
+    "timestamp": "2026-11-28 12:13:24+00:00",
+    "sample_seq": 1024,
+    "reasons": [
+      "invalid_soil",
+      "outside_analysis_adc_domain"
+    ]
+  },
+  {
+    "timestamp": "2026-11-28 12:13:54+00:00",
+    "sample_seq": 1025,
+    "reasons": [
+      "invalid_soil",
+      "outside_analysis_adc_domain"
+    ]
+  },
+  {
+    "timestamp": "2026-11-28 12:14:24+00:00",
+    "sample_seq": 1026,
+    "reasons": [
+      "invalid_soil",
+      "outside_analysis_adc_domain"
+    ]
+  },
+  {
+    "timestamp": "2026-11-28 12:14:54+00:00",
+    "sample_seq": 1027,
+    "reasons": [
+      "invalid_soil",
+      "outside_analysis_adc_domain"
+    ]
+  },
+  {
+    "timestamp": "2026-11-28 12:15:24+00:00",
+    "sample_seq": 1028,
+    "reasons": [
+      "invalid_soil",
+      "outside_analysis_adc_domain"
+    ]
+  },
+  {
+    "timestamp": "2026-11-28 17:56:25+00:00",
+    "sample_seq": 1710,
+    "reasons": [
+      "outside_analysis_adc_domain"
+    ]
+  }
+]

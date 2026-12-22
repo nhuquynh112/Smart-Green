@@ -1,0 +1,10 @@
+{
+  "source": "PostgreSQL repeatable-read read-only snapshot",
+  "snapshot_path": "artifacts/w11-audit-20261201/database-snapshot.json",
+  "snapshot_sha256": "d4c58acaada485abdbae51a89152e69c2f08e14d5d520d186dfb6d07ea5333dc",
+  "captured_at": "2026-12-01T06:18:00.549161+00:00",
+  "selection": "garden-01 real; received_at >= session.start and < session.end; measured_at for minute bins",
+  "raw_modified": false,
+  "database_modified": false,
+  "original_journal_history_complete": false
+}

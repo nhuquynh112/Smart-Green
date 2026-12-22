@@ -1,0 +1,171 @@
+{
+  "rows": 2507,
+  "boots": {
+    "b686fa5397dbee22": 2507
+  },
+  "calibrations": {
+    "soil-2511-979": 2507
+  },
+  "duplicate_identity": 0,
+  "invalid_soil": 0,
+  "invalid_air": 0,
+  "adc_zero": 0,
+  "soil_below_wet979": 0,
+  "light_saturated": 1387,
+  "pump_on_samples": 0,
+  "received_at": {
+    "first": "2026-12-02 09:09:05.357367+00:00",
+    "last": "2026-12-03 07:57:08.979831+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.002459,
+    "gaps_over90": [
+      {
+        "after": "2026-12-03 02:01:40.572365+00:00",
+        "before": "2026-12-03 03:58:00.599953+00:00",
+        "seconds": 6980.027588
+      }
+    ]
+  },
+  "timestamp": {
+    "first": "2026-12-02 09:09:03+00:00",
+    "last": "2026-12-03 07:57:07+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.0,
+    "gaps_over90": [
+      {
+        "after": "2026-12-03 02:01:36+00:00",
+        "before": "2026-12-03 03:57:06+00:00",
+        "seconds": 6930.0
+      }
+    ]
+  },
+  "ranges": {
+    "soil_pct": {
+      "min": 8.812011,
+      "max": 42.75457,
+      "missing": 0
+    },
+    "soil_raw": {
+      "min": 1856,
+      "max": 2376,
+      "missing": 0
+    },
+    "temperature_c": {
+      "min": 31.6,
+      "max": 32.9,
+      "missing": 0
+    },
+    "humidity_pct": {
+      "min": 57.3,
+      "max": 71.7,
+      "missing": 0
+    },
+    "light_raw": {
+      "min": 891,
+      "max": 4095,
+      "missing": 0
+    }
+  },
+  "soil_jumps_over20pp": [
+    {
+      "at": "2026-12-02 14:30:05.486991+00:00",
+      "previous": 19.06005,
+      "current": 42.75457
+    }
+  ],
+  "duration_seconds": 82093.0,
+  "first_sample": {
+    "device_id": "garden-01",
+    "boot_id": "b686fa5397dbee22",
+    "sample_seq": 14,
+    "uptime_ms": 390003,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-02 09:09:05.357367+00:00",
+    "soil_raw": 2370,
+    "soil_pct": 9.203655,
+    "soil_valid": true,
+    "temperature_c": 32.8,
+    "humidity_pct": 62.3,
+    "air_valid": true,
+    "light_raw": 1915,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-12-02 09:09:03+00:00",
+    "pump_on": false
+  },
+  "last_sample": {
+    "device_id": "garden-01",
+    "boot_id": "b686fa5397dbee22",
+    "sample_seq": 2750,
+    "uptime_ms": 82472323,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-03 07:57:08.979831+00:00",
+    "soil_raw": 2256,
+    "soil_pct": 16.64491,
+    "soil_valid": true,
+    "temperature_c": 32.7,
+    "humidity_pct": 64.0,
+    "air_valid": true,
+    "light_raw": 991,
+    "light_lux": null,
+    "tank_ok": false,
+    "timestamp": "2026-12-03 07:57:07+00:00",
+    "pump_on": false
+  },
+  "gaps": [
+    {
+      "before": "2026-12-03 02:01:36+00:00",
+      "after": "2026-12-03 03:57:06+00:00",
+      "seconds": 6930.0,
+      "missing_sequence": 230
+    }
+  ],
+  "minute_quality": {
+    "input_rows": 2507,
+    "rows_without_selected_time": 0,
+    "output_minutes": 1368,
+    "excluded_minutes": 118,
+    "exclusions": {
+      "outside_journal_coverage": 1,
+      "watering_minute": 2,
+      "missing_telemetry": 115
+    },
+    "time_basis": "device_timestamp",
+    "as_of": "2026-12-03T07:57:16+00:00",
+    "time_proxy": false,
+    "data_origin": "real",
+    "feature_version": "v2-watering-events",
+    "automatic_irrigation_approved": false,
+    "note": "Closed-minute aggregates. Proxy timestamps remain labelled; no pump duration inferred from hand watering."
+  },
+  "active_sessions": 0,
+  "database_history_complete": false,
+  "derived_history_complete": true,
+  "mode_counts": {
+    "OFF": 2507
+  },
+  "clock_faults": 0,
+  "storage_faults": 0,
+  "window_counts": [
+    {
+      "horizon": 30,
+      "strict_original": 0,
+      "control": 1115,
+      "common": 1115,
+      "no_saturation": 433
+    },
+    {
+      "horizon": 60,
+      "strict_original": 0,
+      "control": 1025,
+      "common": 1025,
+      "no_saturation": 387
+    }
+  ]
+}

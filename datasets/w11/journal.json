@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "device_id": "garden-01",
+  "calibration_id": "soil-2511-979",
+  "data_origin": "real",
+  "coverage_start": "2026-11-30T06:05:49+00:00",
+  "coverage_end": "2026-12-01T06:14:56+00:00",
+  "history_complete": false,
+  "last_watered_at_before_start": null,
+  "events": [
+    {
+      "actual_ms": null,
+      "ended_at": "2026-11-30T08:35:57.000Z",
+      "event_id": "c3d9a9cd1799e70cb0163b3491de06b0",
+      "method": "hand",
+      "started_at": "2026-11-30T08:35:05.000Z",
+      "volume_ml": null
+    }
+  ],
+  "unknown_intervals": [],
+  "observations": [],
+  "notes": "di chuyển đầu dò sang vị trí khác lúc 22:13"
+}

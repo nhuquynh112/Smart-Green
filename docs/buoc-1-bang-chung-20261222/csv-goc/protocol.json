@@ -1,0 +1,15 @@
+{
+  "status": "RETROSPECTIVE_DEVELOPMENT_ONLY",
+  "hypothesis": "Longer causal soil trends plus water-age features may reduce cycle-dependent bias; compare light/no-light and capped cycle weighting.",
+  "budget": "10 fixed configurations x 3 forward cycle folds x 2 horizons = 60 fits; no adaptive search",
+  "configurations": "Current Ridge control/light alpha100 uniform; long-trend Ridge control/light alpha100 or1000 uniform or capped-cycle weighting",
+  "history": "60 continuous minutes plus anchor, no missing values or watering; same common eligible windows for all models including Persistence and current-feature refit",
+  "folds": {"R1": "prior C1/C3/C4 -> R1", "R2_R3": "prior plus R1 -> R2 postwater and R3 as one cycle", "R4": "prior plus R1 plus R2 postwater plus R3 -> R4"},
+  "weighting": "Per-cycle inverse count normalized and capped at 0.5 to 2 before final mean normalization; no target/phase weighting",
+  "gates": "Each horizon separately: all 3 cycle folds MAE skill >=10%, RMSE <=Persistence, every phase with >=30 windows skill >=-5%; inadequate phases block readiness. Lowest equal-cycle mean relative MAE ranks development candidates only.",
+  "limitations": "All R1-R4 previously inspected; no independent-test claim. 60min history excludes early postwatering period. Even passing requires new independent W12 after prospective lock.",
+  "W12_used": false,
+  "production_changed": false,
+  "can_trigger_pump": false,
+  "SG_AI_COMMANDS_ENABLED": false
+}

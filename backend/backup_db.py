@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import uuid
 from datetime import date, datetime, timezone
 from decimal import Decimal
 from pathlib import Path
@@ -39,7 +40,7 @@ def create_backup(db: Database, output_dir: str | Path | None = None,
     output = Path(output_dir) if output_dir is not None else ROOT / "backups"
     output.mkdir(parents=True, exist_ok=True)
     stamp = (timestamp or datetime.now(timezone.utc)).astimezone(timezone.utc)
-    name = stamp.strftime("backup_%Y%m%d_%H%M%S.json")
+    name = stamp.strftime("backup_%Y%m%d_%H%M%S_%f_") + uuid.uuid4().hex + ".json"
     backup = {
         "format_version": 1,
         "created_at": stamp.isoformat(),
@@ -49,7 +50,12 @@ def create_backup(db: Database, output_dir: str | Path | None = None,
         if not db.sqlite:
             # Keep every table at the same snapshot while telemetry keeps arriving.
             db.execute_on(conn, "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY")
-        for table, ordering in TABLES.items():
+        tables = dict(TABLES)
+        # Older databases may not yet have the independent float-status table.
+        exists = db.one_on(conn, "SELECT name FROM sqlite_master WHERE type='table' AND name='float_status'") if db.sqlite else db.one_on(conn, "SELECT to_regclass('float_status') AS name")
+        if exists and exists['name']:
+            tables['float_status'] = 'device_id'
+        for table, ordering in tables.items():
             backup["tables"][table] = db.all_on(conn, f"SELECT * FROM {table} ORDER BY {ordering}")
     target = output / name
     temporary = target.with_suffix(target.suffix + ".tmp")

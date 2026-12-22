@@ -12,11 +12,17 @@ def reconcile(document, device_id, calibration_id, rows, pump_events, reviewed_u
     start, end = pd.Timestamp(doc['start']), pd.Timestamp(doc['end'])
     cutoff = min(end, pd.Timestamp(reviewed_until))
     anchor = doc['last_watered_at_before_start']
-    if not anchor:
-        raise ValueError('Nhật ký thiếu thời điểm kết thúc lần tưới trước phiên')
+    derived_anchor = not anchor
+    if derived_anchor:
+        known = [pd.Timestamp(e['ended_at']) for e in doc['events']
+                 if e['method'] == 'hand' and pd.Timestamp(e['ended_at']) <= cutoff]
+        if not known:
+            raise ValueError('Nhật ký thiếu mốc tưới: chưa biết lần tưới trước phiên và không có lần tưới tay đã hoàn tất trong phiên')
+        anchor = min(known)
     anchor = pd.Timestamp(anchor)
+    usable_start = max(start, anchor) if derived_anchor else start
     # Full bins must lie inside reviewed coverage, including both boundaries.
-    selected = [r for r in rows if start <= pd.Timestamp(r['measured_at']).floor('min')
+    selected = [r for r in rows if usable_start <= pd.Timestamp(r['measured_at']).floor('min')
                 and pd.Timestamp(r['measured_at']).floor('min') + pd.Timedelta(minutes=1) <= cutoff]
     intervals = []
     for event in pump_events:
@@ -28,7 +34,7 @@ def reconcile(document, device_id, calibration_id, rows, pump_events, reviewed_u
                 continue  # A later explicitly reviewed watering establishes a new anchor.
             raise ValueError('Reset/thời lượng bơm không rõ sau mốc tưới đã biết; cần đối soát phiên mới')
         b = a + pd.Timedelta(milliseconds=event['actual_ms'])
-        if b <= anchor:
+        if b <= anchor and not (derived_anchor and b >= start):
             continue
         if a < start or b > cutoff:
             raise ValueError('Sự kiện bơm vượt phạm vi nhật ký đã đối soát')
@@ -51,6 +57,6 @@ def reconcile(document, device_id, calibration_id, rows, pump_events, reviewed_u
     if any(a <= previous_b for (_, previous_b), (a, _) in zip(intervals, intervals[1:])):
         raise ValueError('Sự kiện bơm chồng lấn; cần đối soát')
     # Previous end is an anchor, not a fabricated volume or pump duration.
-    events = [dict(reason='Manual', started_at=anchor.timestamp(), ended_at=anchor.timestamp())]
+    events = [] if derived_anchor else [dict(reason='Manual', started_at=anchor.timestamp(), ended_at=anchor.timestamp())]
     events += [dict(reason='Manual', started_at=a.timestamp(), ended_at=b.timestamp()) for a,b in intervals]
     return selected, events

@@ -1,0 +1,12 @@
+{
+  "role": "development_training_candidate",
+  "cycle": "C4-W10-water-20261128T090159Z",
+  "cutoff": "2026-11-28 12:13:00+00:00",
+  "quarantine": "First detected ADC-zero minute through session end; recovery is not proof of restored physical accuracy. Includes unexplained later jumps. Sensitivity counts only for technical remainder.",
+  "unknown_prior_water_in_original_db": true,
+  "prior_water_confirmed_by_user": "2026-11-24T08:58:09Z",
+  "raw_modified": false,
+  "no_interpolation": true,
+  "can_trigger_pump": false,
+  "production_changed": false
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "device_id": "garden-01",
+  "calibration_id": "soil-2511-979",
+  "data_origin": "real",
+  "coverage_start": "2026-11-25T03:35:15+00:00",
+  "coverage_end": "2026-11-25T15:35:29+00:00",
+  "history_complete": true,
+  "last_watered_at_before_start": "2026-11-24T08:58:09.000Z",
+  "events": [],
+  "unknown_intervals": [],
+  "observations": [],
+  "notes": ""
+}

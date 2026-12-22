@@ -1,0 +1,5 @@
+PASS dataset SHA256 manifest
+PASS raw export == PostgreSQL snapshot (pytest)
+PASS candidate/source input hashes (pytest)
+PASS ZIP CRC
+No database/application/firmware mutations; no fit or model promotion.

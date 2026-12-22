@@ -1,0 +1,175 @@
+{
+  "rows": 259,
+  "boots": {
+    "2417b2b36bef490b": 259
+  },
+  "calibrations": {
+    "soil-2511-979": 259
+  },
+  "duplicate_identity": 0,
+  "invalid_soil": 0,
+  "invalid_air": 0,
+  "adc_zero": 0,
+  "soil_below_wet979": 0,
+  "light_saturated": 83,
+  "pump_on_samples": 0,
+  "received_at": {
+    "first": "2026-12-07 14:52:09.704027+00:00",
+    "last": "2026-12-07 17:01:10.471644+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.032267500000003,
+    "gaps_over90": []
+  },
+  "timestamp": {
+    "first": "2026-12-07 14:52:07+00:00",
+    "last": "2026-12-07 17:01:08+00:00",
+    "missing": 0,
+    "duplicates": 0,
+    "backwards": 0,
+    "interval_median": 30.0,
+    "gaps_over90": []
+  },
+  "ranges": {
+    "soil_pct": {
+      "min": 1.305483,
+      "max": 27.41514,
+      "missing": 0
+    },
+    "soil_raw": {
+      "min": 2091,
+      "max": 2491,
+      "missing": 0
+    },
+    "temperature_c": {
+      "min": 30.3,
+      "max": 31.1,
+      "missing": 0
+    },
+    "humidity_pct": {
+      "min": 69.7,
+      "max": 73.4,
+      "missing": 0
+    },
+    "light_raw": {
+      "min": 2419,
+      "max": 4095,
+      "missing": 0
+    }
+  },
+  "soil_jumps_over20pp": [
+    {
+      "at": "2026-12-07 15:27:09.234360+00:00",
+      "previous": 1.89295,
+      "current": 27.41514
+    }
+  ],
+  "duration_seconds": 7779.0,
+  "prewater_seconds": 2077.0,
+  "postwater_seconds": 5667.0,
+  "sequence_missing": 0,
+  "uptime_decreases": 0,
+  "max_interval_seconds": 31.0,
+  "mode_counts": {
+    "OFF": 259
+  },
+  "fault_counts": {
+    "clock_fault": 0,
+    "storage_fault": 0
+  },
+  "active_sessions": 0,
+  "first_sample": {
+    "device_id": "garden-01",
+    "boot_id": "2417b2b36bef490b",
+    "sample_seq": 8,
+    "uptime_ms": 209101,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-07 14:52:09.704027+00:00",
+    "soil_raw": 2482,
+    "soil_pct": 1.89295,
+    "soil_valid": true,
+    "temperature_c": 30.4,
+    "humidity_pct": 70.9,
+    "air_valid": true,
+    "light_raw": 2559,
+    "light_lux": null,
+    "tank_ok": true,
+    "timestamp": "2026-12-07 14:52:07+00:00",
+    "pump_on": false
+  },
+  "last_sample": {
+    "device_id": "garden-01",
+    "boot_id": "2417b2b36bef490b",
+    "sample_seq": 266,
+    "uptime_ms": 7949668,
+    "calibration_id": "soil-2511-979",
+    "data_origin": "real",
+    "received_at": "2026-12-07 17:01:10.471644+00:00",
+    "soil_raw": 2390,
+    "soil_pct": 7.898172,
+    "soil_valid": true,
+    "temperature_c": 31.1,
+    "humidity_pct": 73.4,
+    "air_valid": true,
+    "light_raw": 4095,
+    "light_lux": null,
+    "tank_ok": false,
+    "timestamp": "2026-12-07 17:01:08+00:00",
+    "pump_on": false
+  },
+  "recorded_water_event": {
+    "actual_ms": null,
+    "ended_at": "2026-12-07T15:27:10.000Z",
+    "event_id": "b8cce8f07ddeffee868cdc313c34d37c",
+    "method": "hand",
+    "started_at": "2026-12-07T15:26:35.000Z",
+    "volume_ml": 40
+  },
+  "first_stable_block_after_water": {
+    "first": "2026-12-07T22:29:07+07:00",
+    "confirmed_at": "2026-12-07T22:38:38+07:00",
+    "range_pp": 0.9138389999999994,
+    "max_step_pp": 0.7180159999999987,
+    "rule": "20 consecutive valid samples; gaps <=45s; range <=2pp; step <=1pp. Signal stability only, not physical accuracy."
+  },
+  "role": "sensor-check only",
+  "history_confirmation": "pending",
+  "raw_modified": false,
+  "can_trigger_pump": false,
+  "segments": [
+    {
+      "segment": "prewater",
+      "n": 69,
+      "soil_min": 1.305483,
+      "soil_max": 2.219321,
+      "soil_median": 1.827676,
+      "max_adjacent_step": 0.6527420000000002
+    },
+    {
+      "segment": "duringwater",
+      "n": 2,
+      "soil_min": 1.89295,
+      "soil_max": 27.41514,
+      "soil_median": 14.654045,
+      "max_adjacent_step": 25.522190000000002
+    },
+    {
+      "segment": "postwater_0_10min",
+      "n": 20,
+      "soil_min": 8.681462,
+      "soil_max": 17.75457,
+      "soil_median": 8.9751955,
+      "max_adjacent_step": 7.702345000000001
+    },
+    {
+      "segment": "postwater_after10min",
+      "n": 168,
+      "soil_min": 7.310705,
+      "soil_max": 10.18277,
+      "soil_median": 8.583551,
+      "max_adjacent_step": 0.8485629999999986
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "session_id": "4675028b673172c27d66253434801044",
+  "device_id": "garden-01",
+  "revision": 14,
+  "active": 0,
+  "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-03T07:57:16+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-12-02T14:30:06.000Z\",\"event_id\":\"180995e3f0e2b06561b17963b4f86815\",\"method\":\"hand\",\"started_at\":\"2026-12-02T14:29:30.000Z\",\"volume_ml\":30}],\"history_complete\":false,\"last_watered_at_before_start\":\"2026-12-01T12:03:10.000Z\",\"name\":\"w11-r2\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-12-02T09:09:03+00:00\",\"unknown_intervals\":[]}"
+}

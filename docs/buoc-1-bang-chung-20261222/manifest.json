@@ -1,0 +1,20 @@
+{
+  "source": "artifacts/delta-v4-20261206",
+  "model": "long_control_a1000_uniform",
+  "independent_test": false,
+  "files": {
+    "PHIEU_BO_SUNG_BANG_CHUNG.md": "d20365f9fcfbeddeaf31b429d4d2857444bcca3b2cc73104f9381185516893ce",
+    "README.md": "f9c14443bb763e0d3172d55c798dcbdddcd25b998548c913d0866abc325a3289",
+    "csv-goc/decision.json": "60bb9c697e0bfab5c136a3bc7aee072f965c6acd1db3d158b0f114a293a549f2",
+    "csv-goc/metrics.csv": "e573ffd4a472aeb1a3b1d5c732b4499fd77b391314c658baf8831b37936b5c7a",
+    "csv-goc/predictions-30-R1.csv": "6850ce5a758fd3210848c7a1871e808ef38ecdb3abbf29e936f86a930c217358",
+    "csv-goc/predictions-30-R4.csv": "8ec11b17aef6d862bfe4db93d96fa4506691275ca19372ee95d9a521cfc5eb7a",
+    "csv-goc/predictions-60-R1.csv": "387066bda9a87e5b6ba892fd660b0a5b69eaeca21536411510c4cba6a23291bf",
+    "csv-goc/predictions-60-R4.csv": "182fd89ada705a9eae967ec2247da740db5041fbf5e25e808bf837078f1f6240",
+    "csv-goc/protocol.json": "5ee89bfaea71a372bf52790a47c5d3b25cb47a19dad0e34d4f7a558750529d33",
+    "csv-goc/splits.json": "fc75602baf350b8a1f37e0c0e5f2afdbe2de743eeadac62b03a35658a22e61b2",
+    "du-bao-W11-R1.png": "0a92565ada88f799ae8d0dc2626c9774cda246dda31ec752b93cd9b1a83d406c",
+    "du-bao-W11-R4.png": "f29213ecec65307e61bb8b35851ae2f5c231e27c3408c6c7c4db126f13919e77",
+    "kiem-tra-so-lieu.json": "b20d40b42cdbf5d70d007881aad90ebf338c39aac5e5378b01fe57a9be130a73"
+  }
+}

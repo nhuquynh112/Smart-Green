@@ -1,0 +1,42 @@
+{
+  "status": "proposal_pending_user_approval",
+  "date": "2026-12-03",
+  "sources_first": [
+    "https://datapub.gfz-potsdam.de/download/10.5880.FIDGEO.2020.015ihun/hyd.zip",
+    "https://rdr.kuleuven.be/dataset.xhtml?persistentId=doi:10.48804/FQAAAM"
+  ],
+  "arms": [
+    "persistence",
+    "internal_only",
+    "public_trained_with_internal_train_scale_calibration",
+    "mixed"
+  ],
+  "horizons_minutes": [
+    30,
+    60
+  ],
+  "models_initial": [
+    "Ridge",
+    "RandomForest",
+    "HistGradientBoosting"
+  ],
+  "public_internal_weight_ratios": [
+    "1:1",
+    "1:3"
+  ],
+  "quality_gates": [
+    "license_verified",
+    "actual_timestamp_cadence_verified",
+    "measured_targets_only",
+    "event_history_verified_for_no_future_watering_task",
+    "cycle_and_location_grouping",
+    "train_only_transformations",
+    "same_evaluation_rows_per_arm"
+  ],
+  "validation": "new_unseen_cycles_after_retrospective_development",
+  "final_test": "W12_only_after_freeze",
+  "deployment_change_authorized": false,
+  "can_trigger_pump": false,
+  "SG_AI_COMMANDS_ENABLED": false,
+  "bulk_download_started": false
+}

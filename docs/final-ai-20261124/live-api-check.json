@@ -1,0 +1,52 @@
+{
+  "prediction": {
+    "status": "available",
+    "data_origin": "real",
+    "model": "persistence",
+    "forecast_kind": "baseline",
+    "can_trigger_pump": false,
+    "mode": "replay",
+    "horizon_minutes": 30,
+    "predicted_soil_pct": 41.677545,
+    "target_at": "2026-11-24T14:56:00+00:00",
+    "forecasts": [
+      {
+        "horizon_minutes": 30,
+        "predicted_soil_pct": 41.677545,
+        "target_at": "2026-11-24T14:56:00+00:00"
+      },
+      {
+        "horizon_minutes": 60,
+        "predicted_soil_pct": 41.677545,
+        "target_at": "2026-11-24T15:26:00+00:00"
+      }
+    ],
+    "as_of": "2026-11-24T14:25:00+00:00",
+    "available_at": "2026-11-24T14:26:00+00:00",
+    "generated_at": "2026-11-25T03:03:02.303993+00:00",
+    "conditional_on": "no_additional_irrigation",
+    "reviewed_journal": {
+      "session_id": "778e1a904d52bf0f02f0fff13706a4f7",
+      "revision": 8,
+      "saved_history_complete": false,
+      "review_source": "explicit_per_request_confirmation"
+    },
+    "advice": "Dự báo cơ sở giữ nguyên độ ẩm. Kiểm tra đất và cây trước khi tưới; không suy ra lượng nước từ kết quả này.",
+    "scope": "historical_replay_not_live",
+    "uses_light": false,
+    "uses_water_history": "eligibility_guard_only"
+  },
+  "history_entries": 2,
+  "command_count_before": 30,
+  "command_count_after": 30,
+  "model_evaluation": {
+    "selected_model": "persistence",
+    "data_origin": "real",
+    "horizons": [
+      30,
+      60
+    ],
+    "test_mae": {},
+    "scope": "Baseline giữ nguyên độ ẩm; xem báo cáo đánh giá thực nghiệm. Không dùng mô hình synthetic cho dữ liệu thực."
+  }
+}

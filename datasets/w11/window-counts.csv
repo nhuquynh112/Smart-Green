@@ -1,0 +1,9 @@
+segment,horizon,control,common,no_saturation
+strict_original_journal,30,0,0,0
+conditional_technical_unsplit_DO_NOT_USE,30,1211,1211,481
+before_move_recovered,30,299,299,160
+after_move_new_position,30,845,845,258
+strict_original_journal,60,0,0,0
+conditional_technical_unsplit_DO_NOT_USE,60,1181,1181,451
+before_move_recovered,60,269,269,130
+after_move_new_position,60,815,815,228

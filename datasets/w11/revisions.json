@@ -1,0 +1,44 @@
+[
+  {
+    "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+    "revision": 1,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-11-30T06:05:49+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-11-30T06:05:58.404672+00:00"
+  },
+  {
+    "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+    "revision": 2,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-11-30T08:35:57.000Z\",\"event_id\":\"c3d9a9cd1799e70cb0163b3491de06b0\",\"method\":\"hand\",\"started_at\":\"2026-11-30T08:35:05.000Z\",\"volume_ml\":null}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11\",\"notes\":\"\",\"observations\":[],\"start\":\"2026-11-30T06:05:49+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-11-30T08:37:18.548527+00:00"
+  },
+  {
+    "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+    "revision": 3,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":null,\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-11-30T08:35:57.000Z\",\"event_id\":\"c3d9a9cd1799e70cb0163b3491de06b0\",\"method\":\"hand\",\"started_at\":\"2026-11-30T08:35:05.000Z\",\"volume_ml\":null}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11\",\"notes\":\"di chuyển đầu dò sang vị trí khác lúc 22:13\",\"observations\":[],\"start\":\"2026-11-30T06:05:49+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-11-30T15:15:01.918157+00:00"
+  },
+  {
+    "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+    "revision": 4,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-01T06:14:56.613706+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-11-30T08:35:57.000Z\",\"event_id\":\"c3d9a9cd1799e70cb0163b3491de06b0\",\"method\":\"hand\",\"started_at\":\"2026-11-30T08:35:05.000Z\",\"volume_ml\":null}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11\",\"notes\":\"di chuyển đầu dò sang vị trí khác lúc 22:13\",\"observations\":[],\"start\":\"2026-11-30T06:05:49+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-01T06:14:56.698168+00:00"
+  },
+  {
+    "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+    "revision": 5,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-01T06:14:56+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-11-30T08:35:57.000Z\",\"event_id\":\"c3d9a9cd1799e70cb0163b3491de06b0\",\"method\":\"hand\",\"started_at\":\"2026-11-30T08:35:05.000Z\",\"volume_ml\":null}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11\",\"notes\":\"di chuyển đầu dò sang vị trí khác lúc 22:13\",\"observations\":[],\"start\":\"2026-11-30T06:05:49+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-01T06:14:59.525544+00:00"
+  },
+  {
+    "session_id": "2a2288bfd4fe88b3f1098ff2755c28de",
+    "revision": 6,
+    "document": "{\"calibration_id\":\"soil-2511-979\",\"end\":\"2026-12-01T06:14:56+00:00\",\"events\":[{\"actual_ms\":null,\"ended_at\":\"2026-11-30T08:35:57.000Z\",\"event_id\":\"c3d9a9cd1799e70cb0163b3491de06b0\",\"method\":\"hand\",\"started_at\":\"2026-11-30T08:35:05.000Z\",\"volume_ml\":null}],\"history_complete\":false,\"last_watered_at_before_start\":null,\"name\":\"w11\",\"notes\":\"di chuyển đầu dò sang vị trí khác lúc 22:13\",\"observations\":[],\"start\":\"2026-11-30T06:05:49+00:00\",\"unknown_intervals\":[]}",
+    "reviewed_by": "admin",
+    "saved_at": "2026-12-01T06:15:00.474028+00:00"
+  }
+]

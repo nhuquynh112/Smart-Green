@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "artifacts/w08-final-20261124/audit-reviewed-intervention/W01-minutes.csv": "7fd8ef85d3ff16329ca1ea0a1050dc68e76443622329ae054a033ee6f40042ea",
+    "artifacts/w08-final-20261124/audit-reviewed-intervention/W02-minutes.csv": "f0f32ce944ff44c47bc2140d8a46caec8c8f800ce1c7bc689c26c5b7ca73f66f",
+    "artifacts/w08-final-20261124/audit-reviewed-intervention/W03-minutes.csv": "040474ff5cb6c5dcb1632f7b9af51a4a8432c85221bc731c15d8925bda36d05b",
+    "artifacts/w08-final-20261124/audit-reviewed-intervention/W08-R1-minutes.csv": "1c2318e7f98270cbc594663e71d4c64c3fb2206972bcc625866df67e9c5791f2",
+    "datasets/w09/minutes-conservative.csv": "486e4a1362bf4fe04a9eeac8ad3211ccf6c642a7046cabfd3f0743b37e66e7b6",
+    "artifacts/w10-ai-20261129/training-input-W10.csv": "9e21e4f73af54390b4a5b36fda66721118c78374eb418fec6c8379ee10c74d36"
+  },
+  "models": {
+    "artifacts/w10-ai-20261129/horizon-30/ridge_light.joblib": "1c49ce8095abc4e16622ced05b78e76886decb1edba3d54f71db415b8eb5fc7b",
+    "artifacts/w10-ai-20261129/horizon-30/ridge_control.joblib": "eaa748ab351ece8e93cf2c279d62475444fb21e3d08c2ca5f5f2318186319bf7",
+    "artifacts/w10-ai-20261129/horizon-30/random_forest_light.joblib": "669cb2c46791df0ab8f10191371571223b385f20c192cafae0562846fa117164",
+    "artifacts/w10-ai-20261129/horizon-30/hist_gradient_boosting_light.joblib": "c2de85ef32b3accff31e3be17254d75b8b0e7af5eff5a06c80ea3ea6bc0b7900",
+    "artifacts/w10-ai-20261129/horizon-30/random_forest_control.joblib": "ca9eea3cbb12d135fa950ef4ae404c77bb2d7a5c534fa234f31acbb0e4801491",
+    "artifacts/w10-ai-20261129/horizon-30/hist_gradient_boosting_control.joblib": "8906ba83df502a74d5292b55f4997d76e363fba8e34cd81ff892f67ab592e28a",
+    "artifacts/w10-ai-20261129/horizon-60/ridge_light.joblib": "37da7c6c166116b9a04c0c07ee5db291d21b16e889ea60c373a32354ac868c63",
+    "artifacts/w10-ai-20261129/horizon-60/ridge_control.joblib": "6c0d76ee581da76e4e2025cdd26646ffeb686490962d70ab5a1d27c015df5231",
+    "artifacts/w10-ai-20261129/horizon-60/random_forest_light.joblib": "774304153e5817f3f4257463817ce22d8f5180f38cd1d10ebd8cdbeb7628eccf",
+    "artifacts/w10-ai-20261129/horizon-60/hist_gradient_boosting_light.joblib": "f42ba04b0c54887608a6d9dcd35984124d3129941e933254a1b51c6ec482c6f5",
+    "artifacts/w10-ai-20261129/horizon-60/random_forest_control.joblib": "a301eb5823fa1cfb078b321f1b89101811c85d51fe172c2b477219c8d5b55401",
+    "artifacts/w10-ai-20261129/horizon-60/hist_gradient_boosting_control.joblib": "ebf35dc00f52335afd515d8e13c2d73fea2bd1ed48c01e2b6786311ce707e273"
+  },
+  "prior_models": {
+    "artifacts/w08-final-20261124/frozen/horizon-30/ridge_light.joblib": "4a4b2fd33eb8e62a9d422c880ed53766d998a37681be9502e3dc85b5c81938d8",
+    "artifacts/w08-final-20261124/frozen/horizon-30/ridge_control.joblib": "55215618847417fedd21930ea809dc26fb6f80b032d55352ecd018676699f3d9",
+    "artifacts/w08-final-20261124/frozen/horizon-30/random_forest_light.joblib": "864269a1a4803d19f9899bf9005bd5a4291c6c893b1d10ac91f8196e5e83c340",
+    "artifacts/w08-final-20261124/frozen/horizon-30/linear_regression_control.joblib": "ccefd055f6fab6d22a5bd65a764dc206a8ecf1f4b3952ea90257529ed322baa0",
+    "artifacts/w08-final-20261124/frozen/horizon-30/hist_gradient_boosting_light.joblib": "1bb84cfa38647ae3f8d041ce5639a09fbcd64d1b8d2aab87a10c62760d6b9567",
+    "artifacts/w08-final-20261124/frozen/horizon-30/random_forest_control.joblib": "8b25ef3d56728bb03896da1d18ac6f38c4efbcf69f1148e5db0de8aab3ed64e7",
+    "artifacts/w08-final-20261124/frozen/horizon-30/linear_regression_light.joblib": "c087958bb9de4b17b9251cdb51fbb40578bdee5c5551315954c4b759bec403ba",
+    "artifacts/w08-final-20261124/frozen/horizon-30/hist_gradient_boosting_control.joblib": "abcd633e2c082f5cdcc35b9f6cdc01d8e88e1cceb8e69183af702af272011475",
+    "artifacts/w08-final-20261124/frozen/horizon-60/ridge_light.joblib": "ca2d7948195d9b1118eaa05d3c3b83be17dd692d44d901866d54005214da7153",
+    "artifacts/w08-final-20261124/frozen/horizon-60/ridge_control.joblib": "b4a371e01b5adca26bc3cdf1a8e8832f8def8cbd0894e46de14940f5b10c4255",
+    "artifacts/w08-final-20261124/frozen/horizon-60/random_forest_light.joblib": "6786a24cb04e2594d1a3fdfad76f30c8dead701729a3228d4a744baf87031b0c",
+    "artifacts/w08-final-20261124/frozen/horizon-60/linear_regression_control.joblib": "c39d08012211ff0db93251b789402b29d62fb8f6aed27b8042c2b4e6ee1da04e",
+    "artifacts/w08-final-20261124/frozen/horizon-60/hist_gradient_boosting_light.joblib": "4d94e8e459b971d5eaded476f73f575071950388d7a5b0e1c1325f33db05a3c1",
+    "artifacts/w08-final-20261124/frozen/horizon-60/random_forest_control.joblib": "de8da595813cb7d46c8cdadf53ee8ca1b06bcd8e39405fe6079fedd4ef6ec8cd",
+    "artifacts/w08-final-20261124/frozen/horizon-60/linear_regression_light.joblib": "0523a97627f4c3b052136449103b814be10cdade992f6a8364a0f0f0f143305f",
+    "artifacts/w08-final-20261124/frozen/horizon-60/hist_gradient_boosting_control.joblib": "c85674dead9e94ce642ee08eae91e574d666e0437cea2090c701b0f136de1c93"
+  }
+}
