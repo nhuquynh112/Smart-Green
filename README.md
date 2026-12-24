@@ -4,10 +4,16 @@
 
 Dự án hướng đến một hệ thống gồm thiết bị IoT, FastAPI backend, PostgreSQL, dashboard web và mô hình dự đoán độ ẩm đất trước 30/60 phút. AI hiện chỉ dự báo, không có quyền điều khiển bơm; ESP32 kiểm tra điều kiện và giới hạn an toàn cho các lệnh điều khiển.
 
-> **Cập nhật 17/11/2026:** Đã có backend/Dashboard, dữ liệu thực W01–W05 và thí nghiệm AI delta. Delta cải thiện so với RF tuyệt đối nhưng chưa thắng Persistence ổn định; chưa thay model production hoặc phê duyệt AI tưới tự động. Nghiệm thu bản phần cứng cuối và hồ sơ bảo vệ còn cần hoàn tất.
+> **Cập nhật 22/12/2026:** Đã có dữ liệu thực đến nhóm phiên W11, dự báo Persistence và tùy chọn Ridge v4 thử nghiệm trên Dashboard. Ridge chưa vượt Persistence ổn định qua các chu kỳ, nên Persistence vẫn là dự báo chính và AI không điều khiển bơm. Báo cáo đã bổ sung mô tả cây/chậu/đầu dò và bốn ca an toàn được Như Quỳnh xác nhận đạt; số đo định lượng và thử mất Wi-Fi chưa có hồ sơ đầy đủ. W11-R6 đang được theo dõi riêng; W12 chưa kiểm thử độc lập.
 
 - [Việc còn lại của TV1](docs/TV1_REMAINING_TASKS.md)
-- [Báo cáo AI delta và bảng MAE 30/60 phút](docs/DELTA_AI_EVALUATION_2026-11-17.md)
+- [Kết quả Ridge v4 trên W11-R1–W11-R4](docs/w11-r1-r4-summary-20261206/README.md)
+- [Báo cáo đồ án mới nhất — Word](docs/bao-cao-do-an-20261130/Bao_cao_do_an_Smart_Garden.docx)
+- [Bằng chứng thực nghiệm bổ sung ngày 22/12](docs/bao-cao-do-an-20261130/evidence/USER_CONFIRMATION_20261222.md)
+- [Kế hoạch đánh giá R6 đã chốt](docs/r6-next-evaluation-20261222/PLAN.md)
+- [R6 sau dịch đầu dò và tưới 100 mL ngày 22/12](docs/r6-events-20261222/README.md)
+- [Tổng hợp R6 tại snapshot 23:42 ngày 22/12](docs/r6-final-20261222/README.md)
+- [R6 sau tưới đến 18:53 ngày 22/12](docs/r6-post-water-20261222T115309Z/README.md)
 - [Chạy backend/Dashboard](backend/README.md)
 - [Gói dữ liệu W05 và cách kiểm chứng](datasets/w05/README.md)
 
@@ -26,10 +32,12 @@ Dự án hướng đến một hệ thống gồm thiết bị IoT, FastAPI back
 | Cảm biến, relay và máy bơm | Đã lắp ráp và kiểm thử cơ bản trên phần cứng |
 | Firmware `bringup` | Đã thử đọc cảm biến, xuất JSON, hiệu chuẩn và bơm có giám sát |
 | Firmware vận hành `esp32dev` | Đã có mã cho điều khiển, mạng và các cơ chế bảo vệ; còn cần nghiệm thu trên thiết bị và backend thật |
-| Thu thập và xử lý dữ liệu | Đã xử lý W01–W05, có nhật ký, báo cáo chất lượng và checksum |
+| Thu thập và xử lý dữ liệu | Đã có hồ sơ W01–W10 và W11/các phiên lặp; từng phiên có chính sách chất lượng, không phải mọi mẫu đều được dùng để học máy |
 | PostgreSQL | Đã dùng để lưu các phiên thu thực nghiệm; cần nghiệm thu khôi phục backup |
 | FastAPI và dashboard | Đã có telemetry, điều khiển, nhật ký phiên và xuất dữ liệu; cần nghiệm thu bản cuối |
-| AI dự đoán độ ẩm | Đã đánh giá 30/60 phút trên W01–W05; còn thiếu nhiều chu kỳ độc lập để xác nhận tổng quát hóa |
+| AI dự đoán độ ẩm | Persistence làm dự báo chính; Ridge v4 chạy thử nghiệm, chưa đạt tiêu chí ổn định qua ba chu kỳ; W12 chưa kiểm thử độc lập |
+| Bằng chứng phần cứng | Bốn ca được Như Quỳnh xác nhận đạt: OFF/reset, phao, giới hạn xung và cooldown/ngân sách; chưa có số đo/log riêng đầy đủ |
+| Báo cáo đồ án | Đã sắp xếp chương 6–7, bổ sung biểu đồ đối chứng và mô tả thực nghiệm ngày 22/12; phần demo còn do người thực nghiệm trình bày |
 | Tưới tự động trên cây | Chưa triển khai |
 
 Việc đã có mã nguồn hoặc kiểm thử trên máy tính không thay thế nghiệm thu phần cứng và thử nghiệm toàn hệ thống.
@@ -50,7 +58,7 @@ Kiến trúc đã có trong mã nguồn (nghiệm thu bản cuối còn mở):
 Cảm biến → ESP32 ←──── Wi-Fi / HTTP ────→ FastAPI ←──→ Dashboard web
              │                             │
              │                             ├── PostgreSQL
-             │                             └── AI dự đoán / đề xuất tưới
+             │                             └── Dự báo Persistence / Ridge thử nghiệm
              ▼
      Kiểm tra điều kiện an toàn
              │
@@ -116,7 +124,7 @@ Smart-Green/
 │   ├── tool/             # Script parse_logs.py
 │   └── platformio.ini    # Hai môi trường: bringup và esp32dev
 ├── backend/              # FastAPI, Dashboard, database adapter và tests
-├── datasets/             # Gói nghiên cứu đã chọn lọc (W05)
+├── datasets/             # Hồ sơ phiên thực, nhật ký và dữ liệu đã chọn lọc
 ├── artifacts/            # Model, dữ liệu và kết quả thực nghiệm được chọn để theo dõi
 ├── ai/                   # Pipeline dự đoán và kiểm thử AI
 ├── db/                   # SQL nhập dữ liệu bench
@@ -228,6 +236,24 @@ smart-green-train data/synthetic.csv --horizon 30 --output artifacts/synthetic
 
 Kết quả của lệnh trên sử dụng **dữ liệu giả lập**, chỉ phục vụ kiểm thử pipeline. Không sử dụng chúng làm bằng chứng về độ chính xác trên cây thật. Chi tiết nằm trong [AI runbook](docs/TV1_AI_RUNBOOK.md).
 
+## Kết quả dự báo trên dữ liệu thực
+
+Ridge v4 được so với Persistence trên cùng cửa sổ, với dấu dương là giảm MAE:
+
+| Chu kỳ phát triển | 30 phút | 60 phút |
+| --- | ---: | ---: |
+| W11-R1 | +17,94% | +26,26% |
+| W11-R2/W11-R3 | +2,88% | +5,92% |
+| W11-R4 | −13,26% | +1,95% |
+
+W11-R2 và W11-R3 thuộc cùng chu kỳ tưới. Đây là đánh giá hồi cứu trên dữ liệu phát triển đã xem, không phải kiểm thử độc lập. Mức cải thiện chưa ổn định theo chu kỳ và pha sau tưới; chưa đủ để thay Persistence. MAE dùng điểm phần trăm trên thang cảm biến tương đối, không phải VWC hoặc tỷ lệ tiết kiệm nước.
+
+R6 được lưu và đánh giá riêng theo từng bản chụp, với mô hình đã chốt và nhật ký tưới thực tế. Bản chụp 16:25 ngày 22/12 có 5.290 mẫu, ghi nhận dịch đầu dò lúc 10:21 và tưới tay 16:13:40–16:14:50 (100 mL theo xác nhận người thu). Cửa sổ chính 10:15–16:15 chưa thể kết luận do bố trí đầu dò đã đổi; phân tích phụ trước dịch đầu dò có điều kiện và chưa cho thấy lợi thế trên đoạn mới. Xem [báo cáo sự kiện và phân tích R6 mới](docs/r6-events-20261222/README.md).
+
+Kết quả R6 không tự cập nhật vào báo cáo đồ án hoặc trở thành kết quả W12. Giữ [bản chụp R6 lúc 01:09 ngày 22/12](docs/w11-r6-update-20261222/README.md) và [kế hoạch đã chốt](docs/r6-next-evaluation-20261222/PLAN.md) để đối chiếu lịch sử.
+
+Tổng hợp R6 tại snapshot 23:42:02 ngày 22/12 có 5.988 bản ghi; phiên vẫn mở tại cutoff. Tách P1 trước mất nguồn và P2 sau cắm lại, không tạo cửa sổ qua gián đoạn 19:11–20:39. Trên 178/118 cửa sổ có chung lịch sử 60 phút cho 30/60 phút, Ridge kết hợp giảm MAE 5,04%/2,00% nhưng RMSE cao hơn Persistence; riêng P2/60 phút tăng MAE 6,83%. Chưa có ưu thế ổn định, không đổi mô hình triển khai hoặc cấp quyền bơm cho AI. [Kết quả cuối và kiểm chứng độc lập](docs/r6-final-20261222/README.md). Kết quả 18:53 trước đây giảm 38,73%/69,93% trên 68/38 cửa sổ được giữ như hồ sơ trung gian, không đại diện đoạn thu dài hơn.
+
 ## Nguyên tắc điều khiển
 
 - Phao báo thiếu nước phải ngăn bơm khởi động và được kiểm tra trong quá trình chạy.
@@ -241,10 +267,10 @@ Firmware runtime đã có mã cho nhiều cơ chế trên, nhưng còn cần ngh
 
 ## Công việc còn lại
 
-1. Nghiệm thu phiên bản cuối: backend/Dashboard, nhật ký, xuất dữ liệu và dự báo có/không đủ điều kiện.
-2. Ghi bằng chứng phần cứng: ba lần tưới đo riêng, STOP/OFF, phao, reset và phục hồi mạng; không coi ACK là đo lưu lượng thực tế.
-3. Thu thêm chu kỳ tưới tự nhiên, giữ chu kỳ tương lai chưa quan sát làm test; không dùng lại W05 để vừa chọn model vừa công bố kiểm định độc lập.
-4. Hoàn thiện báo cáo, sơ đồ mạch thực tế, slide/video và kiểm tra backup/restore trên database thử.
+1. Trình diễn bản cuối: backend/Dashboard, nhật ký, xuất dữ liệu và dự báo có/không đủ điều kiện; phân biệt xem lại lịch sử với dự báo hiện tại.
+2. Hoàn thiện phép đo lưu lượng ba lần và thử mất Wi-Fi; bốn ca đã xác nhận đạt vẫn chưa có hồ sơ đo định lượng đầy đủ. Không coi ACK là lượng nước thực đo.
+3. Tiếp tục kiểm định R6 theo nhật ký tưới thực tế và kế hoạch đã chốt; không đổi mô hình hoặc cửa sổ chỉ để tìm kết quả tốt. R6 là dữ liệu phát triển, W12 giữ riêng.
+4. Hoàn thiện slide/demo bảo vệ, xác nhận phân công và kiểm tra backup/restore trên database thử. Không tự ghi kết quả của demo tương lai là đã hoàn thành.
 
 Xem [danh sách TV1](docs/TV1_REMAINING_TASKS.md) để phân biệt phần đã kiểm thử offline với phần chưa nghiệm thu thực tế.
 
@@ -268,7 +294,7 @@ Xem [danh sách TV1](docs/TV1_REMAINING_TASKS.md) để phân biệt phần đã
 - [Kế hoạch triển khai TV1](docs/TV1_PLAN.md)
 - [Nguồn tham khảo](docs/REFERENCES.md)
 
-Các tài liệu chi tiết có thể ghi nhận tiến độ ở thời điểm trước; mốc tổng quan của README này là **07/11/2026**.
+Mốc tổng quan của README này là **22/12/2026**. Các báo cáo có ngày và tài liệu bàn giao cũ phản ánh lần thực nghiệm tương ứng; đọc cùng hồ sơ cập nhật ở đầu trang.
 
 
 ## Làm việc offline không cần ESP32 — cập nhật 08/11/2026
